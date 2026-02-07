@@ -1,0 +1,267 @@
+% Debate Transcript Template for Pandoc
+% Optimized for Chinese/English bilingual debates
+% Usage: pandoc debate.md -o debate.pdf --template=debate.latex --pdf-engine=xelatex
+
+\documentclass[12pt,a4paper]{article}
+
+% ====================
+% Package Setup
+% ====================
+
+% Page geometry
+\usepackage{geometry}
+\geometry{
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+}
+
+% CJK (Chinese-Japanese-Korean) support
+\usepackage{xeCJK}
+\setCJKmainfont{Noto Serif CJK SC}[
+    BoldFont = Noto Serif CJK SC Bold
+]
+\setCJKsansfont{Noto Sans CJK SC}[
+    BoldFont = Noto Sans CJK SC Bold
+]
+
+% Alternative CJK fonts (uncomment if needed):
+% \setCJKmainfont{STSong}              % macOS
+% \setCJKmainfont{SimSun}              % Windows
+% \setCJKmainfont{AR PL UMing CN}      % Linux
+
+% Colors for speaker differentiation
+\usepackage{xcolor}
+\definecolor{speakerblue}{HTML}{2c3e50}
+\definecolor{speakerred}{HTML}{c0392b}
+\definecolor{speakerteal}{HTML}{16a085}
+\definecolor{speakerpurple}{HTML}{8e44ad}
+\definecolor{speakergold}{HTML}{f39c12}
+\definecolor{speakergreen}{HTML}{27ae60}
+\definecolor{timestampgray}{HTML}{7f8c8d}
+
+% Typography and sections
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% Lists with tighter spacing
+\setlist{nosep}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{$if(title)$$title$$endif$}
+\fancyhead[R]{$if(date)$$date$$endif$}
+\fancyfoot[C]{\thepage}
+
+% Graphics and figures
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+
+% Set default figure placement
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue,
+    pdfauthor={$for(author)$$author.name$$sep$; $endfor$},
+    pdftitle={$title$},
+    pdfsubject={Debate Transcript}
+}
+
+% ====================
+% Bibliography Setup
+% ====================
+
+$if(natbib)$
+\usepackage{natbib}
+\bibliographystyle{$if(biblio-style)$$biblio-style$$else$plainnat$endif$}
+$endif$
+
+$if(biblatex)$
+\usepackage[$if(biblio-style)$style=$biblio-style$,$endif$$for(biblatexoptions)$$biblatexoptions$$sep$,$endfor$]{biblatex}
+$for(bibliography)$
+\addbibresource{$bibliography$}
+$endfor$
+$endif$
+
+$if(csl-refs)$
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2]
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  \setlength{\itemsep}{0.5em}
+  \setlength{\listparindent}{0pt}}}
+ {\end{list}}
+$endif$
+
+% ====================
+% Custom Commands
+% ====================
+
+% Fix for pandoc's tightlist command
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% Speaker name formatting
+\newcommand{\speakername}[2]{%
+    \vspace{0.3cm}%
+    \noindent{\large\textbf{\textcolor{#1}{#2}}}%
+}
+
+% Timestamp formatting
+\newcommand{\timestamp}[1]{%
+    {\small\textit{\textcolor{timestampgray}{#1}}}%
+}
+
+% Turn content (prevent orphans and widows)
+\newcommand{\turncontent}[1]{%
+    \par
+    #1
+    \par
+}
+
+% Section formatting for debate segments
+\titleformat{\section}
+    {\Large\bfseries}
+    {\thesection}{1em}{}
+\titleformat{\subsection}
+    {\large\bfseries}
+    {\thesubsection}{1em}{}
+
+% ====================
+% Typography Settings
+% ====================
+
+% Prevent orphans and widows
+\widowpenalty=10000
+\clubpenalty=10000
+
+% Better line breaking for CJK
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+% Paragraph settings
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.5em}
+
+% ====================
+% Document Metadata
+% ====================
+
+$if(title)$
+\title{$title$}
+$endif$
+
+$if(author)$
+\author{$for(author)$$author.name$$sep$ \and $endfor$}
+$endif$
+
+$if(date)$
+\date{$date$}
+$endif$
+
+% ====================
+% Document Begin
+% ====================
+
+\begin{document}
+
+% Title page
+$if(title)$
+\begin{center}
+    \vspace*{2cm}
+    {\Huge\bfseries\color{speakerblue} $title$}
+    
+    $if(subtitle)$
+    \vspace{0.5cm}
+    {\large $subtitle$}
+    $endif$
+    
+    \vspace{0.5cm}
+    
+    $if(date)$
+    {\large $date$}
+    $endif$
+    
+    \vspace{1cm}
+    
+    $if(topic)$
+    {\textit{主题:} $topic$}
+    
+    \vspace{0.3cm}
+    $endif$
+    
+    $if(format)$
+    {\textit{形式:} $format$}
+    
+    \vspace{0.3cm}
+    $endif$
+    
+    $if(description)$
+    {\textit{说明:} $description$}
+    $endif$
+\end{center}
+\newpage
+$endif$
+
+% Abstract (if provided)
+$if(abstract)$
+\begin{abstract}
+$abstract$
+\end{abstract}
+\newpage
+$endif$
+
+% Table of Contents (if requested)
+$if(toc)$
+{
+\hypersetup{linkcolor=black}
+\setcounter{tocdepth}{$toc-depth$}
+\tableofcontents
+}
+\newpage
+$endif$
+
+% ====================
+% Main Content
+% ====================
+
+$body$
+
+% ====================
+% Bibliography
+% ====================
+
+$if(natbib)$
+$if(bibliography)$
+$if(biblio-title)$
+$if(has-chapters)$
+\renewcommand\bibname{$biblio-title$}
+$else$
+\renewcommand\refname{$biblio-title$}
+$endif$
+$endif$
+\bibliography{$for(bibliography)$$bibliography$$sep$,$endfor$}
+$endif$
+$endif$
+
+$if(biblatex)$
+\printbibliography$if(biblio-title)$[title=$biblio-title$]$endif$
+$endif$
+
+\end{document}

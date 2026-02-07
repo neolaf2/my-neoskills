@@ -1,0 +1,2973 @@
+{
+  "notebooks": [
+    {
+      "index": 1,
+      "id": "8303224a-74eb-4bb0-aa36-b6ed5e79be15",
+      "title": "Functorism: A Categorical Grammar for Universal Intelligence",
+      "is_owner": true,
+      "created_at": "2026-01-23T17:58:34"
+    },
+    {
+      "index": 2,
+      "id": "22aa52b0-e841-4563-8be4-4bc42f20451d",
+      "title": "Ray Kurzweil and the Exponential Path to Singularity 2045",
+      "is_owner": true,
+      "created_at": "2026-01-23T07:54:08"
+    },
+    {
+      "index": 3,
+      "id": "e44fb1ac-2e80-47dd-8b3b-465437966a51",
+      "title": "The Singularity Countdown: Ray Kurzweil on AGI and Human Evolution",
+      "is_owner": true,
+      "created_at": "2026-01-23T07:53:17"
+    },
+    {
+      "index": 4,
+      "id": "58f04e07-2629-40a1-8600-6951ce823cfd",
+      "title": "The Edge Dyad: Evaluating Human and Agent Symbiosis",
+      "is_owner": true,
+      "created_at": "2026-01-23T00:20:30"
+    },
+    {
+      "index": 5,
+      "id": "5a984370-ef91-45ef-a417-96618b8ec3ba",
+      "title": "Claude\u2019s Constitution: A Framework for Ethical Agency and Safety",
+      "is_owner": true,
+      "created_at": "2026-01-22T11:42:28"
+    },
+    {
+      "index": 6,
+      "id": "63911e9a-2434-41c0-87e5-9bded680888d",
+      "title": "P3394 Agent SDK and Multi-Agent Orchestration Framework Development",
+      "is_owner": true,
+      "created_at": "2026-01-22T11:02:57"
+    },
+    {
+      "index": 7,
+      "id": "ab5da0c0-842d-4df8-b967-b31f6d370ca9",
+      "title": "Demis Hassabis: Leading the AI Frontier at Google DeepMind",
+      "is_owner": true,
+      "created_at": "2026-01-21T20:21:30"
+    },
+    {
+      "index": 8,
+      "id": "aa62f188-9b40-4780-b4b9-15930ea9dc46",
+      "title": "The 4D Chess of OpenAI\u2019s Revenue and Growth Strategy",
+      "is_owner": true,
+      "created_at": "2026-01-21T20:20:56"
+    },
+    {
+      "index": 9,
+      "id": "555c3a33-fcf4-4d50-8fb5-ec722651a2a2",
+      "title": "The AI Pivot: Software Engineering in the Next Two Years",
+      "is_owner": true,
+      "created_at": "2026-01-19T20:43:43"
+    },
+    {
+      "index": 10,
+      "id": "3385b9b0-2a82-4ca9-ad96-f9c910967f2f",
+      "title": "The IEEE P3428 Standard: Architecting the Future of Educational AI",
+      "is_owner": true,
+      "created_at": "2026-01-19T18:02:51"
+    },
+    {
+      "index": 11,
+      "id": "1fb9ec5f-185f-4731-beb7-7dd8da7a29e3",
+      "title": "Agent-based Student Companion and Tutor System Design",
+      "is_owner": true,
+      "created_at": "2026-01-19T06:53:24"
+    },
+    {
+      "index": 12,
+      "id": "79ebfa75-e827-4308-90e6-85012f51b251",
+      "title": "The Spatiotemporal Recursion Duality",
+      "is_owner": true,
+      "created_at": "2026-01-19T00:04:46"
+    },
+    {
+      "index": 13,
+      "id": "b06f0c57-2dbd-45ea-abbf-4beb5ca9d1f6",
+      "title": "ROMA: A Recursive Framework for Hierarchical Multi-Agent Systems",
+      "is_owner": true,
+      "created_at": "2026-01-18T20:26:30"
+    },
+    {
+      "index": 14,
+      "id": "2dfdee94-d436-46c7-9b0b-18084ae572b2",
+      "title": "Recursive Language Models and Long-Context Performance Engineering",
+      "is_owner": true,
+      "created_at": "2026-01-18T20:01:04"
+    },
+    {
+      "index": 15,
+      "id": "b9fcd9f4-f0c8-4be3-ad24-6e8791663ea3",
+      "title": "Infinite Context: The Rise of Recursive Language Models",
+      "is_owner": true,
+      "created_at": "2026-01-18T19:30:00"
+    },
+    {
+      "index": 16,
+      "id": "8d1457aa-bb1e-49d0-a36d-466d8c4a9da4",
+      "title": "Claude Code: Major Feature Updates and Multi-Agent Orchestration",
+      "is_owner": true,
+      "created_at": "2026-01-17T23:16:52"
+    },
+    {
+      "index": 17,
+      "id": "4ca37f3c-dc44-427c-b1b7-70a55dfc1e69",
+      "title": "Building Persistent Memory Systems for AI Collaboration",
+      "is_owner": true,
+      "created_at": "2026-01-16T21:46:05"
+    },
+    {
+      "index": 18,
+      "id": "2834f32e-ed88-430b-bb4b-87b20f73f5b0",
+      "title": "OpenCode vs. Claude Code: The Rise of CLI AI Agents",
+      "is_owner": true,
+      "created_at": "2026-01-16T21:41:15"
+    },
+    {
+      "index": 19,
+      "id": "d69dda61-7fed-4ee4-bc4f-ba0001dbf4b3",
+      "title": "P3394 Draft 0.7",
+      "is_owner": true,
+      "created_at": "2026-01-16T09:41:41"
+    },
+    {
+      "index": 20,
+      "id": "be7d0806-b676-4d38-8060-e8416f685c2c",
+      "title": "Agentic Personas in Education: Simulated Students, Augmented Teachers",
+      "is_owner": true,
+      "created_at": "2026-01-16T07:38:18"
+    },
+    {
+      "index": 21,
+      "id": "93f44d16-2d64-43fc-9f14-a040ac46f63f",
+      "title": "From Augmentation to Symbiosis: The Human-AI Collaboration Paradox",
+      "is_owner": true,
+      "created_at": "2026-01-14T21:54:25"
+    },
+    {
+      "index": 22,
+      "id": "8bfce383-6630-4ac0-81e5-70b636c96179",
+      "title": "The Future of Education - from demand shift to symbiotic intelligence",
+      "is_owner": true,
+      "created_at": "2026-01-13T14:19:56"
+    },
+    {
+      "index": 23,
+      "id": "cb3164f8-feec-4bfa-9170-59183468891a",
+      "title": "The Human 3.0 Evolutionary Architecture Protocol",
+      "is_owner": true,
+      "created_at": "2026-01-12T22:22:21"
+    },
+    {
+      "index": 24,
+      "id": "edf2efbe-40b6-48a8-a540-5af8acea4a0c",
+      "title": "The AI Revolution: Connected TV as the New Media Gateway",
+      "is_owner": true,
+      "created_at": "2026-01-12T16:13:12"
+    },
+    {
+      "index": 25,
+      "id": "7bfa529e-4fa5-41cf-846f-8907687dd355",
+      "title": "Excess Description Length: Measuring Information Absorption in Model Fine-Tuning",
+      "is_owner": true,
+      "created_at": "2026-01-12T14:17:09"
+    },
+    {
+      "index": 26,
+      "id": "e787a75b-7bc6-4da7-a95c-2c74e3385e75",
+      "title": "NEOLAF Agent Specification and Cognitive Lifecycle Architecture",
+      "is_owner": true,
+      "created_at": "2026-01-12T08:48:25"
+    },
+    {
+      "index": 27,
+      "id": "65bfac7a-cfd6-43cf-a502-fdb401c1179d",
+      "title": "\u8fa9\u8bba\uff1a\u8003\u8bd5\u662f\u5426\u5e94\u5141\u8bb8\u4f7f\u7528\u4eba\u5de5\u667a\u80fd",
+      "is_owner": true,
+      "created_at": "2026-01-11T15:34:08"
+    },
+    {
+      "index": 28,
+      "id": "cc904277-b579-4813-a969-1ee5484c020b",
+      "title": "NEOLAF AI+X: The Business Plan 12/2025",
+      "is_owner": true,
+      "created_at": "2026-01-11T12:59:19"
+    },
+    {
+      "index": 29,
+      "id": "e518d50e-1170-4791-91c1-4d9a5cf7bd32",
+      "title": "The Era of Autonomous Agents and Vibe Coding",
+      "is_owner": true,
+      "created_at": "2026-01-10T21:42:15"
+    },
+    {
+      "index": 30,
+      "id": "3a4d49e4-9581-471d-bb3e-d1756452f7d4",
+      "title": "Vibe Coding: The 2026 AI Development Revolution",
+      "is_owner": true,
+      "created_at": "2026-01-10T21:42:15"
+    },
+    {
+      "index": 31,
+      "id": "6b517dd0-a526-4588-89a0-87e3b6655c24",
+      "title": "Scaling AI Ecosystems Through Standardization Strategies",
+      "is_owner": true,
+      "created_at": "2026-01-10T09:11:00"
+    },
+    {
+      "index": 32,
+      "id": "04e4c928-d789-4cba-a161-ae9f00b2476c",
+      "title": "SETA: Scaling Environments for Terminal Agents",
+      "is_owner": true,
+      "created_at": "2026-01-09T08:08:51"
+    },
+    {
+      "index": 33,
+      "id": "4e41bec0-f931-40c2-ac89-de77b01d2470",
+      "title": "Notion System Requirements and JavaScript Activation",
+      "is_owner": true,
+      "created_at": "2026-01-09T08:03:42"
+    },
+    {
+      "index": 34,
+      "id": "d42bf18e-7ef2-46f6-b12b-61ae5739d3ed",
+      "title": "The AI+X 3D Learning Objective Framework",
+      "is_owner": true,
+      "created_at": "2026-01-07T16:35:05"
+    },
+    {
+      "index": 35,
+      "id": "a429179c-a676-4e80-8db9-9081d5b11303",
+      "title": "Symbiotic Intelligence Education: Roadmap to 2028",
+      "is_owner": true,
+      "created_at": "2026-01-07T12:06:41"
+    },
+    {
+      "index": 36,
+      "id": "47da7eb8-ea3a-4d48-898c-d8ac0bf04a71",
+      "title": "NEOLAF AI+X: The Institutional OS for Symbiotic Intelligence Education",
+      "is_owner": true,
+      "created_at": "2026-01-07T12:05:13"
+    },
+    {
+      "index": 37,
+      "id": "f11f5da6-d352-4d6d-a567-6b861e03e3b4",
+      "title": "Claude Code\uff1a\u91cd\u5851\u7f16\u7a0b\u8303\u5f0f\u4e0e\u4eba\u7c7b\u54c1\u5473\u8f6e\u6b21",
+      "is_owner": true,
+      "created_at": "2026-01-07T11:11:02"
+    },
+    {
+      "index": 38,
+      "id": "17c53281-f8e6-4052-b1c1-53839a9d027c",
+      "title": "Narrative Policies: Ancient Storytelling as Prototypical Agent Programming",
+      "is_owner": true,
+      "created_at": "2026-01-07T08:27:27"
+    },
+    {
+      "index": 39,
+      "id": "aa5cdc5f-ce21-4b27-9607-88c4e95353f2",
+      "title": "\u4eba\u5de5\u667a\u80fd\u65f6\u4ee3\u7684\u601d\u7ef4\u4e0e\u6559\u80b2\uff1a\u873b\u8713\u601d\u7ef4,\u4e94\u79cd\u5fc3\u667a\u4e0e\u6559\u80b2\u6539\u9769",
+      "is_owner": true,
+      "created_at": "2026-01-05T18:40:33"
+    },
+    {
+      "index": 40,
+      "id": "71a4c5f0-b7f5-4f18-a89d-c8f6fd4b8bdd",
+      "title": "Neolab: An Agentic Pedagogical System Architecture",
+      "is_owner": true,
+      "created_at": "2026-01-04T19:23:39"
+    },
+    {
+      "index": 41,
+      "id": "3312fa85-fd37-4c3f-a998-eac52696a134",
+      "title": "P3394\u667a\u80fd\u4f53\u67b6\u6784\u4e0e\u901a\u7528\u6d88\u606f\u6846\u67b6\u8bbe\u8ba1\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2026-01-03T21:03:21"
+    },
+    {
+      "index": 42,
+      "id": "6eaeff53-0b16-438a-8e2b-f474d1e032f7",
+      "title": "\u5782\u76f4AI\u667a\u80fd\u4f53\uff1a\u6784\u5efa\u4e13\u4e1a\u5316\u81ea\u4e3b\u7cfb\u7edf\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2026-01-03T19:35:32"
+    },
+    {
+      "index": 43,
+      "id": "d9e3f017-f9ab-42d1-bf09-e9608df303cc",
+      "title": "\u6781\u7b80\u4e3b\u4e49\u89c6\u89d2\u4e0b\u7684 Claude Code \u67b6\u6784\u6790\u89e3",
+      "is_owner": true,
+      "created_at": "2026-01-03T18:09:05"
+    },
+    {
+      "index": 44,
+      "id": "3d9e4a00-02d9-4bb0-aee4-f4783226c9b7",
+      "title": "SIAS AI+X: Leading the Paradigm Shift in Education",
+      "is_owner": true,
+      "created_at": "2026-01-03T10:52:43"
+    },
+    {
+      "index": 45,
+      "id": "5d740f6a-ff1b-4def-8c6d-6c42a9354b68",
+      "title": "\u4e2d\u89c2\u7a7a\u95f4\uff1a\u540e\u4ee3\u7406\u65f6\u4ee3\u7684\u8ba4\u8bc6\u8bba\u57fa\u7840\u8bbe\u65bd",
+      "is_owner": true,
+      "created_at": "2026-01-03T10:52:33"
+    },
+    {
+      "index": 46,
+      "id": "40b0bb3f-afa6-49b2-959f-d91fb0a91a3b",
+      "title": "Jane Austen: The Complete Works",
+      "is_owner": false,
+      "created_at": "2026-01-02T23:36:32"
+    },
+    {
+      "index": 47,
+      "id": "9cf84418-6637-4b62-ad97-2913d8ebe121",
+      "title": "AI \u667a\u80fd\u4f53\uff1a\u6a21\u578b\u4e0a\u4e0b\u6587\u534f\u8bae\u4e0e\u5de5\u5177\u96c6\u6210\u65b0\u8303\u5f0f",
+      "is_owner": false,
+      "created_at": "2026-01-02T23:19:25"
+    },
+    {
+      "index": 48,
+      "id": "d192c65b-dc0b-4dc2-99dd-dda766fe9f54",
+      "title": "AI Coding \u6f14\u8fdb\uff1aSpec \u9a71\u52a8\u4e0e\u4e0a\u4e0b\u6587\u5de5\u7a0b",
+      "is_owner": true,
+      "created_at": "2026-01-02T11:46:45"
+    },
+    {
+      "index": 49,
+      "id": "d750bfb0-cf42-4a72-9172-cb653d772665",
+      "title": "NEOLAF\uff1aAI\u6559\u80b2\u5c31\u4e1a\u4e00\u4f53\u5316\u667a\u80fd\u7cfb\u7edf\u5546\u4e1a\u8ba1\u5212\u4e66",
+      "is_owner": true,
+      "created_at": "2025-12-30T17:10:37"
+    },
+    {
+      "index": 50,
+      "id": "8589fd2f-095b-4ec8-b220-b4f4a5e227fd",
+      "title": "The Architecture of Agency: Symbiotic Intelligence and AI+X Framework",
+      "is_owner": true,
+      "created_at": "2025-12-29T19:47:11"
+    },
+    {
+      "index": 51,
+      "id": "139f01de-ea48-4f42-b574-aaea9b673b48",
+      "title": "NEOLAF AI+X: Chinese government video and presentation",
+      "is_owner": true,
+      "created_at": "2025-12-28T13:47:33"
+    },
+    {
+      "index": 52,
+      "id": "a88c60a6-19b6-4e6f-addb-9e92d4f32e9b",
+      "title": "AI+X \u53cc\u8111\u5b66\u4e60\u8005\u753b\u50cf",
+      "is_owner": true,
+      "created_at": "2025-12-28T12:33:46"
+    },
+    {
+      "index": 53,
+      "id": "182d2a9e-ac74-40ce-8073-45041c908dfa",
+      "title": "Implement AI+X with Agents and AI Workflows",
+      "is_owner": true,
+      "created_at": "2025-12-28T11:29:13"
+    },
+    {
+      "index": 54,
+      "id": "0ef88849-c7aa-4adf-a22f-90dc179bda37",
+      "title": "NEOLAF AI+X: For Institutions - English Video and Audio",
+      "is_owner": true,
+      "created_at": "2025-12-28T10:12:59"
+    },
+    {
+      "index": 55,
+      "id": "bd8044fd-687c-44a5-9a94-3e23f3a574bc",
+      "title": "NEOLAF\uff1aPlatform Provider Pitch - English Deck",
+      "is_owner": true,
+      "created_at": "2025-12-28T09:50:20"
+    },
+    {
+      "index": 56,
+      "id": "46a4a196-4351-43f4-84e6-3c6982400673",
+      "title": "The AI+X Three-Layer Agent Inheritance and Compliance Model",
+      "is_owner": true,
+      "created_at": "2025-12-26T19:10:18"
+    },
+    {
+      "index": 57,
+      "id": "7560a727-424e-4ecd-a840-5e50fae6685f",
+      "title": "Beyond the Prompt: Reimagining Pedagogy for the AI Era",
+      "is_owner": true,
+      "created_at": "2025-12-25T20:19:00"
+    },
+    {
+      "index": 58,
+      "id": "d106e1f5-64e0-43a4-b599-2022f3a065fd",
+      "title": "AI+X\u6559\u5e08\u8d4b\u80fd\u4e0e\u6559\u80b2\u53d8\u9769",
+      "is_owner": false,
+      "created_at": "2025-12-25T19:54:52"
+    },
+    {
+      "index": 59,
+      "id": "99e2e969-581c-4416-b7b3-134cf209ae24",
+      "title": "Pathways to AGI Through Agentic Interaction and Real Labor",
+      "is_owner": true,
+      "created_at": "2025-12-25T19:15:15"
+    },
+    {
+      "index": 60,
+      "id": "5f70c009-bb0e-4bb3-a957-484b6b81a139",
+      "title": "Unlocking Gemini 3.0 Pro: Seven Powerful Hidden Features",
+      "is_owner": true,
+      "created_at": "2025-12-25T18:42:42"
+    },
+    {
+      "index": 61,
+      "id": "89c744ac-a9fd-4331-b87e-cc7e1b623a72",
+      "title": "Agent-Oriented LLMs in 2024",
+      "is_owner": true,
+      "created_at": "2025-12-25T18:42:28"
+    },
+    {
+      "index": 62,
+      "id": "3439fef8-2d94-49df-8d6d-88e35bb95ecb",
+      "title": "Vibe Engineering: From Manual Coding to Agentic Mastery",
+      "is_owner": true,
+      "created_at": "2025-12-25T17:22:09"
+    },
+    {
+      "index": 63,
+      "id": "5338cf24-c52e-493e-94b0-3c4962a6d062",
+      "title": "Vibe Engineering: From Coding Capabilities to AI Collaboration",
+      "is_owner": false,
+      "created_at": "2025-12-25T17:22:01"
+    },
+    {
+      "index": 64,
+      "id": "808306fe-e193-4b0b-9f5d-7ff0ac03d9bb",
+      "title": "The Agentic Future: a16z AI Predictions for 2026",
+      "is_owner": true,
+      "created_at": "2025-12-25T16:55:51"
+    },
+    {
+      "index": 65,
+      "id": "c34c510c-bcf0-4c7e-8794-ee442cea388e",
+      "title": "Agentic Design Patterns and Architectures",
+      "is_owner": true,
+      "created_at": "2025-12-25T15:43:40"
+    },
+    {
+      "index": 66,
+      "id": "003795e3-ecb7-4ba4-b8f9-bb61d3a3491d",
+      "title": "Toposes and Bridges for Artificial General Intelligence",
+      "is_owner": true,
+      "created_at": "2025-12-25T08:12:27"
+    },
+    {
+      "index": 67,
+      "id": "e9bb1145-138f-4e9c-8245-86cadf68d75b",
+      "title": "Causal Reinforcement Learning: Principles, Taxonomy, and Clinical Applications",
+      "is_owner": true,
+      "created_at": "2025-12-25T07:12:55"
+    },
+    {
+      "index": 68,
+      "id": "349eb0b0-67a4-479d-b44f-6dff0d3c7acb",
+      "title": "AI\u8d4b\u80fd\u4e00\u4eba\u516c\u53f8\uff1a12\u6b65\u5b9e\u64cdSOP",
+      "is_owner": true,
+      "created_at": "2025-12-24T08:55:29"
+    },
+    {
+      "index": 69,
+      "id": "ec34d1ba-7a38-4bdb-a787-c01bc787c6f9",
+      "title": "AI+X\u4e0eNEOLAF\uff1a\u6559\u80b2\u5171\u751f\u667a\u80fd\u65b0\u8303\u5f0f",
+      "is_owner": true,
+      "created_at": "2025-12-23T21:55:50"
+    },
+    {
+      "index": 70,
+      "id": "31abc0af-b56e-437b-ba19-1286fb97383c",
+      "title": "LLM Student Simulation: A Framework for Synthetic Learners",
+      "is_owner": true,
+      "created_at": "2025-12-23T09:30:04"
+    },
+    {
+      "index": 71,
+      "id": "8f3a86ed-8241-463f-bf5f-eae43e1e86d3",
+      "title": "DeepMind's AGI Timeline, Ethics, and Societal Transformation",
+      "is_owner": true,
+      "created_at": "2025-12-23T08:24:32"
+    },
+    {
+      "index": 72,
+      "id": "6b3b8427-feca-4967-8b1d-1b6bada467df",
+      "title": "The Singularity Trajectory: 2026 AI and Robotics Predictions",
+      "is_owner": true,
+      "created_at": "2025-12-22T12:28:45"
+    },
+    {
+      "index": 73,
+      "id": "c973a0b4-e615-40e0-abd9-b2f819adeab6",
+      "title": "Human Moats: Navigating Success in the AI Era",
+      "is_owner": true,
+      "created_at": "2025-12-21T15:25:54"
+    },
+    {
+      "index": 74,
+      "id": "b791407d-888f-41b6-a57e-de5b2c20b22d",
+      "title": "Agentic Software Engineering: A KSTAR and Functorial Standards Framework",
+      "is_owner": true,
+      "created_at": "2025-12-21T14:34:13"
+    },
+    {
+      "index": 75,
+      "id": "9f54e8fd-05b5-4c53-b5dc-5a2db0fc7f0e",
+      "title": "Mastering Agentic AI: From n8n Automation to Autonomous Workflows",
+      "is_owner": true,
+      "created_at": "2025-12-20T22:14:24"
+    },
+    {
+      "index": 76,
+      "id": "a83a92f7-bd87-49c1-b7c3-48b8d760223c",
+      "title": "Standardizing Reinforcement Learning Architecture and Compliance Contracts",
+      "is_owner": true,
+      "created_at": "2025-12-18T03:07:56"
+    },
+    {
+      "index": 77,
+      "id": "9f18cb16-dc11-4089-bc0e-1170530d7d09",
+      "title": "Ngo Bao Chau and the Fundamental Lemma Proof",
+      "is_owner": true,
+      "created_at": "2025-12-18T02:13:35"
+    },
+    {
+      "index": 78,
+      "id": "8cdae3c4-f04c-403f-86a4-854dbe28c3ee",
+      "title": "Natural Language as a Programming Language: Review and Proposal",
+      "is_owner": true,
+      "created_at": "2025-12-18T02:13:21"
+    },
+    {
+      "index": 79,
+      "id": "2071b77a-debf-4d1c-b87f-a2a511fea6ee",
+      "title": "Multi-Dimensional Evaluation of Agent Results",
+      "is_owner": true,
+      "created_at": "2025-12-17T17:33:05"
+    },
+    {
+      "index": 80,
+      "id": "4cd8fec6-1b35-45ac-b5d8-a26ea62f59a5",
+      "title": "AI Education: Guarding Thinking in the Algorithm Age",
+      "is_owner": true,
+      "created_at": "2025-12-17T10:57:28"
+    },
+    {
+      "index": 81,
+      "id": "b136d7b3-f84a-41b3-80c2-d58638fafbc7",
+      "title": "Symbiotic Intelligence: Educational ERP for Universities",
+      "is_owner": true,
+      "created_at": "2025-12-16T10:18:47"
+    },
+    {
+      "index": 82,
+      "id": "4b2c8800-a25d-4864-b54c-fa5b0fd39ef5",
+      "title": "\u5148\u950b\u7814\u7a76\u9662\u7b80\u4ecb\u4e0e\u6570\u636e\u5206\u6790",
+      "is_owner": true,
+      "created_at": "2025-12-16T09:13:46"
+    },
+    {
+      "index": 83,
+      "id": "366407d4-d3e0-46e8-8d72-b2a1ecffcda7",
+      "title": "NEOLAF AI+X: Education's Operating System for the AI Era",
+      "is_owner": true,
+      "created_at": "2025-12-15T17:14:05"
+    },
+    {
+      "index": 84,
+      "id": "9c325854-9e27-4cf5-9683-35f3d4d488a1",
+      "title": "SIAS AI Implementation: Dr. Xiao Onboarding and 90-Day OKRs",
+      "is_owner": true,
+      "created_at": "2025-12-13T21:21:41"
+    },
+    {
+      "index": 85,
+      "id": "e5f55862-b745-4b10-9939-ea4d4e220e41",
+      "title": "Claude Code Masterclass: Building Your AI Co-Writing System",
+      "is_owner": true,
+      "created_at": "2025-12-13T10:34:57"
+    },
+    {
+      "index": 86,
+      "id": "fa2f2ebe-7019-4e88-be27-f1bac81a6277",
+      "title": "Post-Hype Personal AI Tool Usage and Agent Collapse",
+      "is_owner": true,
+      "created_at": "2025-12-13T07:24:46"
+    },
+    {
+      "index": 87,
+      "id": "2526368a-a291-45a7-83ee-c5768600b455",
+      "title": "GDPval: Evaluating AI on Economically Valuable Work",
+      "is_owner": true,
+      "created_at": "2025-12-11T17:20:38"
+    },
+    {
+      "index": 88,
+      "id": "10c0fcbe-53d2-4ff0-a665-e55be9a78a6e",
+      "title": "P3394 Standard: Semantic Blocks, Typing, and Agent Interoperability",
+      "is_owner": true,
+      "created_at": "2025-12-11T08:11:49"
+    },
+    {
+      "index": 89,
+      "id": "a3fc06ca-15fd-4a61-97f3-7cedab1a2d01",
+      "title": "NEOLAF Architecture: Memory, Attention, and Computation Model",
+      "is_owner": true,
+      "created_at": "2025-12-10T18:19:16"
+    },
+    {
+      "index": 90,
+      "id": "73f9fa97-b147-4e1c-b859-f4ef9cf9557d",
+      "title": "Claude Agent SDK Skill Architecture and Invocation",
+      "is_owner": true,
+      "created_at": "2025-12-10T16:17:47"
+    },
+    {
+      "index": 91,
+      "id": "79593c0f-29bd-449d-9b44-218b96722e3e",
+      "title": "The Death of Higher Education by AI",
+      "is_owner": true,
+      "created_at": "2025-12-10T16:17:24"
+    },
+    {
+      "index": 92,
+      "id": "78cac452-7096-4b1f-a748-2a13f80d18f2",
+      "title": "AI's Ascent: DeepMind Trends and Innovations",
+      "is_owner": true,
+      "created_at": "2025-12-10T08:14:26"
+    },
+    {
+      "index": 93,
+      "id": "5d3d373c-b523-4c84-8b82-1606cce6b912",
+      "title": "Elser.ai",
+      "is_owner": true,
+      "created_at": "2025-12-09T17:02:16"
+    },
+    {
+      "index": 94,
+      "id": "a2c23006-c75f-4654-a210-4827b8422027",
+      "title": "OaK Architecture: General Intelligence Through Open-Ended Discovery",
+      "is_owner": true,
+      "created_at": "2025-12-08T10:50:03"
+    },
+    {
+      "index": 95,
+      "id": "8f3ccbef-fd98-4408-8f5c-d53de4881acc",
+      "title": "AGI\u6269\u5c55\uff1aHyperon\u5143\u56fe\u4e0e\u6838\u5fc3\u8ba4\u77e5\u7b97\u6cd5",
+      "is_owner": true,
+      "created_at": "2025-12-08T10:15:03"
+    },
+    {
+      "index": 96,
+      "id": "cca065d6-9d00-421d-ab45-111369bcbd8f",
+      "title": "AI\uff1a\u4f20\u64ad\u8303\u5f0f\u91cd\u5851\u4e0e\u5b9e\u8df5",
+      "is_owner": true,
+      "created_at": "2025-12-06T20:57:27"
+    },
+    {
+      "index": 97,
+      "id": "1cfa7fc7-b870-4271-bb6a-499c8774cede",
+      "title": "Elser.AI\uff1a\u4e00\u4eba\u98a0\u8986\u5f71\u89c6\u5267\u7ec4",
+      "is_owner": true,
+      "created_at": "2025-12-05T14:21:00"
+    },
+    {
+      "index": 98,
+      "id": "bffab094-bf68-4886-b38a-56d06ba47e30",
+      "title": "\u751f\u6210\u5f0fAI\uff1a\u4ece\u6784\u60f3\u5230\u4f01\u4e1a\u7cbe\u901a",
+      "is_owner": true,
+      "created_at": "2025-11-30T15:59:36"
+    },
+    {
+      "index": 99,
+      "id": "1d6edddc-a6ca-4904-94e7-6fd0a2cb4ed7",
+      "title": "AI: Tool, Not Inventor, Not Author",
+      "is_owner": true,
+      "created_at": "2025-11-30T11:41:20"
+    },
+    {
+      "index": 100,
+      "id": "092eae9b-872c-44e4-8326-297639623518",
+      "title": "Integrated Memory: Data, Narrative, and AI Understanding",
+      "is_owner": true,
+      "created_at": "2025-11-30T10:41:50"
+    },
+    {
+      "index": 101,
+      "id": "3ee3906e-900f-4432-9b27-1fee865018b2",
+      "title": "PersonaLLM: The Science of LLM Persona Modeling",
+      "is_owner": true,
+      "created_at": "2025-11-30T02:49:30"
+    },
+    {
+      "index": 102,
+      "id": "87613dbd-fa9b-45b6-98f0-b2475217537f",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-11-30T00:45:24"
+    },
+    {
+      "index": 103,
+      "id": "d67544e9-b358-44d3-ac91-45c36c8a89dc",
+      "title": "Neuro-Symbolic Concepts for Learning, Reasoning, and Planning",
+      "is_owner": true,
+      "created_at": "2025-11-29T15:28:05"
+    },
+    {
+      "index": 104,
+      "id": "ca8ce868-328a-4663-a217-9f4592b4e607",
+      "title": "ToolOrchestra: Efficient Agentic Model and Tool Orchestration",
+      "is_owner": true,
+      "created_at": "2025-11-29T15:19:30"
+    },
+    {
+      "index": 105,
+      "id": "9aae6aaa-638c-4b8e-b313-a6849eaf6e8a",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-11-29T09:16:58"
+    },
+    {
+      "index": 106,
+      "id": "78f8e5ea-f604-49ef-82db-b1efe8b33e09",
+      "title": "Cybernetics and Computation: AI's Unified Framework",
+      "is_owner": true,
+      "created_at": "2025-11-28T22:27:16"
+    },
+    {
+      "index": 107,
+      "id": "dbeb721c-f4b5-4b46-b4b1-325a89b3efa5",
+      "title": "NEOLAF: Three-Dimensional Learning for the AI Age",
+      "is_owner": true,
+      "created_at": "2025-11-28T14:02:01"
+    },
+    {
+      "index": 108,
+      "id": "31056626-8e0c-4dd1-a618-adea310a1aed",
+      "title": "\u5546\u4e1a\u8ba1\u5212\u6218\u7565\u7126\u70b9\uff1a\u4ece\u5e03\u9053\u8005\u5230\u5e73\u53f0\u4f9b\u5e94\u5546",
+      "is_owner": true,
+      "created_at": "2025-11-28T14:01:26"
+    },
+    {
+      "index": 109,
+      "id": "c4b07a29-393f-4163-a647-06bc91d646fd",
+      "title": "\u673a\u5668\u610f\u8bc6\u4e0eAGI\u7684\u54f2\u5b66\u63a2\u8ba8",
+      "is_owner": true,
+      "created_at": "2025-11-28T12:23:20"
+    },
+    {
+      "index": 110,
+      "id": "3ed2dc62-8301-49e2-bd9c-2ea7608452ca",
+      "title": "Gemini File Search: Long Context Commoditizes RAG",
+      "is_owner": false,
+      "created_at": "2025-11-28T12:09:30"
+    },
+    {
+      "index": 111,
+      "id": "b309bd30-1f28-47c5-b467-4692018eb116",
+      "title": "DeepSeekMath-V2: Self-Verifying Mathematical Proof Generation",
+      "is_owner": true,
+      "created_at": "2025-11-28T12:08:29"
+    },
+    {
+      "index": 112,
+      "id": "912f0c38-bf65-4bb3-bc0a-8ab53d09123b",
+      "title": "AI Majors: Algorithm Versus Control Theory",
+      "is_owner": true,
+      "created_at": "2025-11-28T08:54:58"
+    },
+    {
+      "index": 113,
+      "id": "29d29b80-745b-4b72-a9f1-e9d011b35f83",
+      "title": "The Block Graph: Foundation of Agentic Text Sculpture",
+      "is_owner": true,
+      "created_at": "2025-11-27T14:02:18"
+    },
+    {
+      "index": 114,
+      "id": "a588925c-8e8d-439d-ac4f-429cfbd4c8e2",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-11-27T13:16:59"
+    },
+    {
+      "index": 115,
+      "id": "0103156e-1827-4861-ac43-108b30d07387",
+      "title": "Functorial Intelligence: The NEOLAF Architecture",
+      "is_owner": true,
+      "created_at": "2025-11-27T06:45:05"
+    },
+    {
+      "index": 116,
+      "id": "31a1e30b-11ea-460a-8b10-09a823b8683f",
+      "title": "Functorism to NEOLAF: A Unified Intelligence Framework",
+      "is_owner": true,
+      "created_at": "2025-11-26T15:35:30"
+    },
+    {
+      "index": 117,
+      "id": "5f999311-05b7-444a-b24b-3004e10c7611",
+      "title": "The Research Renaissance: Generalization and Aligned AI",
+      "is_owner": true,
+      "created_at": "2025-11-26T14:09:38"
+    },
+    {
+      "index": 118,
+      "id": "df0f94b9-c579-4dfd-b999-1ef3ffabf32e",
+      "title": "From Scaling to Research: Generalization and Superintelligence Strategy",
+      "is_owner": true,
+      "created_at": "2025-11-26T08:47:30"
+    },
+    {
+      "index": 119,
+      "id": "6ac66926-4ac1-454e-bd81-f50d94b4a0de",
+      "title": "Computational Systems for Collaborative Learning and Roles",
+      "is_owner": true,
+      "created_at": "2025-11-25T15:25:29"
+    },
+    {
+      "index": 120,
+      "id": "63ffbe23-5114-4c6a-b731-6c8a36594de2",
+      "title": "PID-Kalman: A Unified Dynamic Model of Knowledge Acquisition",
+      "is_owner": true,
+      "created_at": "2025-11-25T15:19:55"
+    },
+    {
+      "index": 121,
+      "id": "7c50c8c4-1462-47dd-aa52-2ae72c246f4a",
+      "title": "\u81ea\u9002\u5e94\u6559\u80b2\u7684\u4e94\u8981\u7d20\u6a21\u578b",
+      "is_owner": true,
+      "created_at": "2025-11-25T14:36:40"
+    },
+    {
+      "index": 122,
+      "id": "fb0850a3-b499-40b2-a075-6ccdc4ddc149",
+      "title": "PID, Kalman, and Functorism: A Unified Learning Theory",
+      "is_owner": true,
+      "created_at": "2025-11-25T14:28:33"
+    },
+    {
+      "index": 123,
+      "id": "22ccfc8d-8f5b-4e06-b4a5-1ac44ea482a1",
+      "title": "\u5b66\u4e60\u7684\u4e94\u7ef4\u8bca\u65ad\u4e0e\u63d0\u5347",
+      "is_owner": true,
+      "created_at": "2025-11-25T14:26:58"
+    },
+    {
+      "index": 124,
+      "id": "fb10d959-f255-42e6-aa69-30406b9f5404",
+      "title": "The Near and Far of AI Agent Execution",
+      "is_owner": true,
+      "created_at": "2025-11-25T14:20:30"
+    },
+    {
+      "index": 125,
+      "id": "68186222-0d87-4456-b53a-7bcdbc753e85",
+      "title": "The 1D to 2D Symbolic Substrate Shift",
+      "is_owner": true,
+      "created_at": "2025-11-25T11:23:08"
+    },
+    {
+      "index": 126,
+      "id": "5a452fcf-6846-40ff-9879-7760a8ec3eac",
+      "title": "Altman and Ive: AI, Design, and Inevitable Products",
+      "is_owner": true,
+      "created_at": "2025-11-25T11:21:05"
+    },
+    {
+      "index": 127,
+      "id": "79dc1d8c-f50a-40bb-9beb-d5e4277a2502",
+      "title": "Critical Points: Chaos, Order, and Universal Structure",
+      "is_owner": true,
+      "created_at": "2025-11-24T22:43:16"
+    },
+    {
+      "index": 128,
+      "id": "25c245af-e1eb-4938-bf18-8701e86bb616",
+      "title": "Building AGI with Gemini and Google Products",
+      "is_owner": true,
+      "created_at": "2025-11-24T18:30:52"
+    },
+    {
+      "index": 129,
+      "id": "2a53a8a8-24ff-4d23-89cc-a8a7389988e8",
+      "title": "Google Antigravity\uff1a\u4e3b\u4f53\u5316\u5168\u6808\u5e94\u7528\u914d\u7f6e\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-11-24T15:06:29"
+    },
+    {
+      "index": 130,
+      "id": "1e4475e2-7800-493b-aeae-7f24b9982b77",
+      "title": "\u897f\u96c5\u601d\u6837\u677f\u5de5\u7a0b\u4e0e\u521b\u4e1a\u8def\u7ebf\u89c4\u5212",
+      "is_owner": true,
+      "created_at": "2025-11-24T11:27:09"
+    },
+    {
+      "index": 131,
+      "id": "6a12b86a-53f3-4474-bb37-d35c1e4cb5c8",
+      "title": "The Flawed Protocol: MCP and the Code Execution Solution",
+      "is_owner": true,
+      "created_at": "2025-11-24T11:25:08"
+    },
+    {
+      "index": 132,
+      "id": "5d7e51e9-2a5f-4bdb-82b7-d0bff5c29067",
+      "title": "\u897f\u96c5\u65af AI \u5b66\u9662\u9879\u76ee\u89c4\u5212\u4e0e\u5546\u4e1a\u7b56\u7565",
+      "is_owner": true,
+      "created_at": "2025-11-24T10:13:00"
+    },
+    {
+      "index": 133,
+      "id": "93c3eca5-9445-4603-8156-85360b113b66",
+      "title": "\u4eba\u5de5\u667a\u80fd\u5982\u4f55\u52a0\u901f\u79d1\u5b66\u53d1\u73b0",
+      "is_owner": true,
+      "created_at": "2025-11-23T18:41:44"
+    },
+    {
+      "index": 134,
+      "id": "9423b45b-7e27-46ae-a725-33f7dfc5bba2",
+      "title": "\u5b66\u4e60\u4e13\u5bb6\u8bc4\u6d4b Google NotebookLM",
+      "is_owner": true,
+      "created_at": "2025-11-23T17:19:54"
+    },
+    {
+      "index": 135,
+      "id": "941dfe01-fb0f-42b0-b1b8-be17c4bb2746",
+      "title": "\u8fde\u7eed\u601d\u7ef4\u673a\u5668\u4e0e\u6df1\u5ea6\u5b66\u4e60\u65b0\u65b9\u5411",
+      "is_owner": true,
+      "created_at": "2025-11-23T17:16:48"
+    },
+    {
+      "index": 136,
+      "id": "1110f14c-2f3f-4827-ad46-7679e583b822",
+      "title": "NEOLAF\u6218\u7565\u5206\u6790\uff1a\u5171\u751f\u667a\u80fd\u6559\u80b2\u84dd\u56fe",
+      "is_owner": false,
+      "created_at": "2025-11-22T18:53:12"
+    },
+    {
+      "index": 137,
+      "id": "1755578e-fa06-4367-a905-aae492c0a9f9",
+      "title": "\u7ecf\u5408\u7ec4\u7ec7\u4eba\u5de5\u667a\u80fd\u80fd\u529b\u6307\u6807\u6982\u89c8",
+      "is_owner": true,
+      "created_at": "2025-11-22T17:28:04"
+    },
+    {
+      "index": 138,
+      "id": "171baee8-1039-4199-884b-4cde6d3346f3",
+      "title": "\u4eba\u5de5\u667a\u80fd\u7684\u6289\u62e9\uff1a\u6743\u529b\u3001\u4f26\u7406\u4e0e\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-11-22T12:01:16"
+    },
+    {
+      "index": 139,
+      "id": "dabf5bbf-eded-4270-a518-0190751c2968",
+      "title": "\u8c37\u6b4c Gemini 3 \u7684\u7a81\u7834\u4e0e\u5f71\u54cd",
+      "is_owner": true,
+      "created_at": "2025-11-22T11:47:16"
+    },
+    {
+      "index": 140,
+      "id": "3de14267-4c81-45f9-9115-6e4594a3bae6",
+      "title": "\u76ae\u4e9a\u6770\u5efa\u6a21\u5668\u4e0e\u4eba\u5de5\u667a\u80fd\u8bbe\u8ba1\u6a21\u5f0f",
+      "is_owner": true,
+      "created_at": "2025-11-22T09:26:05"
+    },
+    {
+      "index": 141,
+      "id": "03754cd1-fa1f-4853-93cb-bce020d1d5c1",
+      "title": "Categorical Semantics of Cyber-Physical Systems Theory",
+      "is_owner": true,
+      "created_at": "2025-11-21T14:02:02"
+    },
+    {
+      "index": 142,
+      "id": "7f269b0d-8a0f-4dd5-868c-41461e2b34ec",
+      "title": "Science of Science: Review and Networks Analysis",
+      "is_owner": true,
+      "created_at": "2025-11-21T08:16:09"
+    },
+    {
+      "index": 143,
+      "id": "77c0e26e-93eb-4fbd-b7bd-aa606e31355c",
+      "title": "AI Literacy and Education: A Special Issue Introduction",
+      "is_owner": true,
+      "created_at": "2025-11-20T22:47:00"
+    },
+    {
+      "index": 144,
+      "id": "5e6fd28a-d249-4b06-b75c-a43edc21a84a",
+      "title": "Mechanica Fables for the Information Age",
+      "is_owner": true,
+      "created_at": "2025-11-20T19:53:50"
+    },
+    {
+      "index": 145,
+      "id": "aeb9283c-427b-43c6-9375-8b1eb3852f53",
+      "title": "Planck Length: Ironic Fables in the Future Tense",
+      "is_owner": true,
+      "created_at": "2025-11-20T19:46:51"
+    },
+    {
+      "index": 146,
+      "id": "a605c43d-7cf8-44ee-8e7a-4c077a162fab",
+      "title": "Topos\u7406\u8bba\u5bfc\u8bba",
+      "is_owner": true,
+      "created_at": "2025-11-20T08:53:12"
+    },
+    {
+      "index": 147,
+      "id": "565d5cd6-3839-4166-8684-5f389bf76aa5",
+      "title": "\u5927\u8bed\u8a00\u6a21\u578b\u3001\u68c0\u7d22\u4e0e\u63d0\u793a\u5de5\u7a0b\u5206\u6790",
+      "is_owner": true,
+      "created_at": "2025-11-20T08:44:59"
+    },
+    {
+      "index": 148,
+      "id": "5fa01471-15bf-4eb4-b932-db45e36c10b9",
+      "title": "\u65e0\u9650\u76f8\u7a7a\u95f4\u4e0e\u65f6\u95f4\u53cc\u5411\u4e4b\u7bad",
+      "is_owner": true,
+      "created_at": "2025-11-19T09:56:11"
+    },
+    {
+      "index": 149,
+      "id": "1215b8c3-d22f-4e83-add4-3b0b3342ab30",
+      "title": "\u4eba\u5de5\u667a\u80fd\u5171\u751f\u667a\u80fd\uff1a\u534f\u4f5c\u95ee\u9898\u89e3\u51b3\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-11-18T15:38:15"
+    },
+    {
+      "index": 150,
+      "id": "ea2a267e-b122-4fa1-9d8a-725f3c77d2e2",
+      "title": "AI\u65f6\u4ee3\u7684\u7ed3\u6784\u5316\u5de5\u4f5c\u6a21\u578b",
+      "is_owner": true,
+      "created_at": "2025-11-18T11:02:30"
+    },
+    {
+      "index": 151,
+      "id": "e5827b4f-0044-4fd7-8614-3b8cb127ecd9",
+      "title": "\u666e\u901a\u4eba\u7684AI\u6311\u6218\uff1a\u4ece\u88c5\u4fee\u5230\u6cd5\u5f8b",
+      "is_owner": true,
+      "created_at": "2025-11-17T13:21:18"
+    },
+    {
+      "index": 152,
+      "id": "51ec49cc-4fda-4841-ae42-055d0ff613bd",
+      "title": "NEOLAF\u8463\u4e8b\u4f1a\u4f1a\u8bae\uff1a\u6218\u7565\u3001\u4ea7\u54c1\u4e0e\u6267\u884c\u7ed3\u6784",
+      "is_owner": true,
+      "created_at": "2025-11-17T09:14:57"
+    },
+    {
+      "index": 153,
+      "id": "349bd8f2-23fa-4440-8c0b-e1d50b497a83",
+      "title": "\u8bbe\u8ba1\u5230\u4ee3\u7801\uff1aCursor\u4e0eAI\u9a71\u52a8\u7684\u5f00\u53d1",
+      "is_owner": true,
+      "created_at": "2025-11-17T09:11:15"
+    },
+    {
+      "index": 154,
+      "id": "4efb5564-fbf2-4fa5-aab4-dc8b26857928",
+      "title": "\u5177\u8eab\u7a7a\u95f4\u667a\u80fd\u7684\u4f53\u9a8c\u5f0f\u4e16\u754c\u5efa\u6a21\u67b6\u6784",
+      "is_owner": true,
+      "created_at": "2025-11-17T01:31:07"
+    },
+    {
+      "index": 155,
+      "id": "a751e9e5-3aca-42f8-8214-17b5606769a7",
+      "title": "\u5177\u8eab\u667a\u80fd\uff1a\u4ece\u7ecf\u9a8c\u5230\u4e16\u754c\u6a21\u578b",
+      "is_owner": true,
+      "created_at": "2025-11-17T00:24:44"
+    },
+    {
+      "index": 156,
+      "id": "86e57bd5-8113-4d68-86a1-e0565d928237",
+      "title": "\u9996\u6b21\u4eba\u5de5\u667a\u80fd\u81ea\u4e3b\u7f51\u7edc\u95f4\u8c0d\u6d3b\u52a8",
+      "is_owner": true,
+      "created_at": "2025-11-16T22:14:19"
+    },
+    {
+      "index": 157,
+      "id": "bdac0125-b15b-4108-a445-b937a0ea5e64",
+      "title": "AI+X\u6559\u80b2\uff1a\u5171\u751f\u667a\u80fd\u4e0e\u5b8f\u89c2\u6218\u7565",
+      "is_owner": true,
+      "created_at": "2025-11-16T02:28:25"
+    },
+    {
+      "index": 158,
+      "id": "c16ebab3-be08-41a2-aaef-e0f70c3bf158",
+      "title": "AI\u5171\u751f\u667a\u80fd\u4e0e\u6559\u80b2\u73b0\u4ee3\u5316",
+      "is_owner": true,
+      "created_at": "2025-11-16T02:27:26"
+    },
+    {
+      "index": 159,
+      "id": "d811a8f9-f644-481b-814e-f6b5ad453e03",
+      "title": "\u521b\u65b0\u6559\u80b2\u201c\u7206\u96f7\u201d\uff1a\u6210\u672c\u3001\u9009\u62d4\u4e0e\u7ed3\u6784\u6027\u56f0\u5883",
+      "is_owner": true,
+      "created_at": "2025-11-16T01:52:21"
+    },
+    {
+      "index": 160,
+      "id": "ae13715a-1044-48be-8c2e-4d65ddb20c29",
+      "title": "\u4eba\u5de5\u667a\u80fd\u65f6\u4ee3\u7684\u5927\u5b66\u6559\u80b2\u4e0e\u5c31\u4e1a",
+      "is_owner": true,
+      "created_at": "2025-11-16T01:47:11"
+    },
+    {
+      "index": 161,
+      "id": "834a24d8-3449-4732-ac0b-08fb06a09306",
+      "title": "\u8ba1\u7b97\u7684\u9012\u5f52\u6a21\u5f0f\u4e0e\u4eba\u673a\u534f\u4f5c",
+      "is_owner": true,
+      "created_at": "2025-11-15T21:01:29"
+    },
+    {
+      "index": 162,
+      "id": "c3198752-b5a0-4c17-9265-bbe4483f7fc8",
+      "title": "AI\u667a\u80fd\u4f53\u67b6\u6784\u4e0e\u5b9e\u6218\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-11-15T20:39:31"
+    },
+    {
+      "index": 163,
+      "id": "b10f1939-f620-4ec9-910b-a754cafc376a",
+      "title": "Agent Skills \u4e0e MCP \u7684\u601d\u8fa8\u548c\u5b9e\u8df5",
+      "is_owner": true,
+      "created_at": "2025-11-15T15:19:38"
+    },
+    {
+      "index": 164,
+      "id": "9d23f75e-82ec-44a3-8d7c-c48b29e26a0c",
+      "title": "\u76f8\u53d8\u4e0e\u5206\u5c94\uff1a\u7ed3\u6784\u7a33\u5b9a\u6027\u7a81\u53d8\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-11-15T09:07:25"
+    },
+    {
+      "index": 165,
+      "id": "9e627f82-6182-40ca-a0e6-97929e57dd9e",
+      "title": "Can AI Be Conscious?",
+      "is_owner": true,
+      "created_at": "2025-11-15T06:53:14"
+    },
+    {
+      "index": 166,
+      "id": "fc69c84c-f763-436b-a96a-d71549766810",
+      "title": "\u610f\u8bc6\u7406\u8bba\u3001\u8bc4\u4f30\u4e0e\u53d1\u5c55\u65b9\u5411",
+      "is_owner": true,
+      "created_at": "2025-11-14T17:19:04"
+    },
+    {
+      "index": 167,
+      "id": "6bc41463-7d7e-4a3f-9de4-4416778c14ed",
+      "title": "\u8bc4\u4f30\u4eba\u5de5\u667a\u80fd\u7cfb\u7edf\u7684\u8ba4\u77e5\u80fd\u529b",
+      "is_owner": true,
+      "created_at": "2025-11-14T17:11:11"
+    },
+    {
+      "index": 168,
+      "id": "adf54241-9e49-488b-912f-244e8fcf1fff",
+      "title": "AI\u65f6\u4ee3\u7684\u5b66\u4e60\u6838\u5fc3\u4e0e\u7cbe\u901a\u4e4b\u8def",
+      "is_owner": true,
+      "created_at": "2025-11-14T15:02:31"
+    },
+    {
+      "index": 169,
+      "id": "c1fe8e4c-1887-427b-a97a-6ffddc51b7f2",
+      "title": "\u590d\u6742\u8111\u7f51\u7edc\u7814\u7a76\u4e0e\u8fde\u63a5\u7ec4\u5b66",
+      "is_owner": true,
+      "created_at": "2025-11-14T11:13:22"
+    },
+    {
+      "index": 170,
+      "id": "ab5826a6-009e-49a8-ad7e-65ea6bc883c9",
+      "title": "\u4eba\u5de5\u667a\u80fd\uff1a\u8ba1\u7b97\u4e3b\u4f53\u57fa\u7840",
+      "is_owner": true,
+      "created_at": "2025-11-14T07:06:34"
+    },
+    {
+      "index": 171,
+      "id": "40ae3957-9c1e-47d0-9e2e-ecd8365410af",
+      "title": "Skills: Code Execution Replaces Model Context Protocol",
+      "is_owner": true,
+      "created_at": "2025-11-13T10:14:56"
+    },
+    {
+      "index": 172,
+      "id": "db4aa739-f604-482e-a572-20394174fc0a",
+      "title": "Mathematics, AI, and the Future of Proof",
+      "is_owner": true,
+      "created_at": "2025-11-12T15:21:55"
+    },
+    {
+      "index": 173,
+      "id": "35c6a6ee-1183-4eee-a82b-b3d34d910ab1",
+      "title": "Cambrian-S: Towards Spatial Supersensing in Video",
+      "is_owner": true,
+      "created_at": "2025-11-12T13:01:25"
+    },
+    {
+      "index": 174,
+      "id": "cceab713-709c-41f3-b192-894ec6d926f7",
+      "title": "\u7406\u89e3\u7684\u672c\u8d28\uff1a\u4ece\u903b\u8f91\u5230\u795e\u7ecf\u7f51\u7edc",
+      "is_owner": true,
+      "created_at": "2025-11-11T20:48:19"
+    },
+    {
+      "index": 175,
+      "id": "045b70e0-4ffd-4801-85c6-1a48b244ea68",
+      "title": "Agda\u4e0eLean\uff1a\u8bc1\u660e\u52a9\u7406\u4e0e\u7c7b\u578b\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-11-11T06:01:46"
+    },
+    {
+      "index": 176,
+      "id": "a2abd7a3-1235-4347-a7b0-2e18f8a47690",
+      "title": "\u751f\u547d\u3001\u8ba1\u7b97\u4e0e\u6df7\u6c8c\u8fb9\u7f18\u7684\u51fd\u5b50\u6d8c\u73b0",
+      "is_owner": true,
+      "created_at": "2025-11-11T06:00:25"
+    },
+    {
+      "index": 177,
+      "id": "f0a64ab5-f897-4aaf-bb3e-c0b4c1c8c05a",
+      "title": "\u5965\u7279\u66fc\u6279\u534f\u4f5c\u5de5\u5177\u5021\u5bfc\u539f\u751fAI\u751f\u4ea7\u529b",
+      "is_owner": true,
+      "created_at": "2025-11-11T05:13:31"
+    },
+    {
+      "index": 178,
+      "id": "1b22a3aa-c5d7-43b4-8214-61dc6233f6d4",
+      "title": "\u603b\u7edf\u4eba\u5de5\u667a\u80fd\u6311\u6218\u8d5b\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-11-11T03:45:47"
+    },
+    {
+      "index": 179,
+      "id": "61676040-d113-4ba1-9988-09df8d20d4d6",
+      "title": "\u4fe1\u606f\u667a\u80fd\u4f53\u5206\u7c7b\u5b66\u4e0e\u4e3b\u4f53\u8bbe\u8ba1\u548c\u754c\u9762\u5f71\u54cd",
+      "is_owner": true,
+      "created_at": "2025-11-10T14:46:43"
+    },
+    {
+      "index": 180,
+      "id": "1d9e4e33-0044-496b-af62-6dc46145f841",
+      "title": "\u5d4c\u5957\u5b66\u4e60\uff1a\u6df1\u5ea6\u67b6\u6784\u7684\u5e7b\u8c61",
+      "is_owner": true,
+      "created_at": "2025-11-10T14:45:57"
+    },
+    {
+      "index": 181,
+      "id": "f26cfd6a-c49a-4b85-a27b-534273eab21f",
+      "title": "\u667a\u6167\u7684\u67b6\u6784\u5e08\uff1a\u516d\u5927\u987f\u609f\u65f6\u523b",
+      "is_owner": true,
+      "created_at": "2025-11-09T14:56:12"
+    },
+    {
+      "index": 182,
+      "id": "5da0c71d-5e5e-41b8-9cf3-f7ca7137555c",
+      "title": "AI\u5148\u9a71\u5171\u8bae\u667a\u80fd\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-11-09T14:55:11"
+    },
+    {
+      "index": 183,
+      "id": "1685908e-bd45-42d7-a837-4aece778f2c3",
+      "title": "PBL Design with Intelligent Preparation Agent",
+      "is_owner": true,
+      "created_at": "2025-11-09T14:53:45"
+    },
+    {
+      "index": 184,
+      "id": "b27b995f-5a3c-40e7-90ca-42661f9f4e50",
+      "title": "\u7a81\u53d8\u7406\u8bba\uff1a\u975e\u7ebf\u6027\u52a8\u529b\u5b66\u7684\u5206\u5c94\u4e0e\u5947\u70b9",
+      "is_owner": true,
+      "created_at": "2025-11-09T12:28:22"
+    },
+    {
+      "index": 185,
+      "id": "4a67132c-6a40-46ed-9255-5c693dbb4b91",
+      "title": "Building LLM Agents",
+      "is_owner": true,
+      "created_at": "2025-11-09T00:29:00"
+    },
+    {
+      "index": 186,
+      "id": "8116705c-ab83-4e23-a8ce-e15a77f32aaa",
+      "title": "\u6559\u80b2\u6559\u5b66\u4e2d\u7684\u5927\u6982\u5ff5\u4e0e\u5b9e\u8df5",
+      "is_owner": true,
+      "created_at": "2025-11-08T08:26:44"
+    },
+    {
+      "index": 187,
+      "id": "69af31de-3255-4a3c-9a87-f206cfb33758",
+      "title": "macOS 26: Design, Spotlight, and New Features",
+      "is_owner": true,
+      "created_at": "2025-11-08T08:09:13"
+    },
+    {
+      "index": 188,
+      "id": "e8f4fa44-36eb-4453-9e34-9b1ee41de9d2",
+      "title": "AI and the Titanic of Traditional Education",
+      "is_owner": true,
+      "created_at": "2025-11-08T08:05:06"
+    },
+    {
+      "index": 189,
+      "id": "01a0c462-2caa-44ec-9eef-fe3366207fec",
+      "title": "Consciousness: Integrated Information Theory and Its Implications",
+      "is_owner": true,
+      "created_at": "2025-11-08T08:04:56"
+    },
+    {
+      "index": 190,
+      "id": "35410b81-816e-4a25-85a3-a7c42c46185b",
+      "title": "The Dual-Brained Professional: Orchestrating Symbiotic Intelligence",
+      "is_owner": true,
+      "created_at": "2025-11-07T05:49:41"
+    },
+    {
+      "index": 191,
+      "id": "9fac3153-4daf-4f99-acef-340ac1067503",
+      "title": "AI+X Paradigm: Symbiotic Intelligence in Education",
+      "is_owner": true,
+      "created_at": "2025-11-07T04:31:28"
+    },
+    {
+      "index": 192,
+      "id": "bb1110ea-f44f-4ba8-a4ef-bec21fa62f35",
+      "title": "AI+X and Symbiotic Intelligence",
+      "is_owner": false,
+      "created_at": "2025-11-06T10:28:46"
+    },
+    {
+      "index": 193,
+      "id": "2e7b7da7-2b5b-4f96-b1d8-9d2cf1a17ca2",
+      "title": "Deterministic Agent Routing and Manifests",
+      "is_owner": true,
+      "created_at": "2025-11-06T08:04:46"
+    },
+    {
+      "index": 194,
+      "id": "aef855a6-1045-404a-a3a8-9b842a015e24",
+      "title": "2025\u5e74\u4eba\u5de5\u667a\u80fd\u4e09\u5927\u6838\u5fc3\u7406\u5ff5",
+      "is_owner": true,
+      "created_at": "2025-11-06T00:18:27"
+    },
+    {
+      "index": 195,
+      "id": "671ab135-55ec-4685-b7e4-4083e103209b",
+      "title": "Digital Healthcare Pilot: Minimum Viable Product Plan",
+      "is_owner": true,
+      "created_at": "2025-11-05T21:04:07"
+    },
+    {
+      "index": 196,
+      "id": "a1b1e42a-6f7f-4217-8c8a-e0886d7ec20f",
+      "title": "\u8c37\u6b4c\u7b2c\u4e09\u5b63\u5ea6\u4e1a\u7ee9\u4e0eAI\u6218\u7565",
+      "is_owner": true,
+      "created_at": "2025-11-03T10:45:54"
+    },
+    {
+      "index": 197,
+      "id": "96d81868-5d8a-4342-b431-9c6f62471f10",
+      "title": "\u6a21\u5f0f\u3001\u4fe1\u606f\u4e0e\u56e0\u679c\u5173\u7cfb",
+      "is_owner": true,
+      "created_at": "2025-11-03T06:57:59"
+    },
+    {
+      "index": 198,
+      "id": "b8dc4e3d-8de2-4356-a7cc-f5f286c58c25",
+      "title": "\u7ed3\u6784\u6620\u5c04:\u7c7b\u6bd4\u7684\u7406\u8bba\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-11-02T18:31:47"
+    },
+    {
+      "index": 199,
+      "id": "f13b255c-dac2-480a-916f-0a3a6b3b7da0",
+      "title": "\u8ba1\u7b97\u4e0e\u7269\u7406\u5b66\u3001\u6570\u5b66\u548c\u4eba\u5de5\u667a\u80fd\u7684\u57fa\u7840",
+      "is_owner": true,
+      "created_at": "2025-11-01T14:52:44"
+    },
+    {
+      "index": 200,
+      "id": "a150d360-ddc6-4078-88d1-255ede4108c7",
+      "title": "\u5171\u751f\u667a\u80fd\u4e0e\u4e2d\u56fd\u6559\u80b2\u73b0\u4ee3\u5316\u6218\u7565",
+      "is_owner": true,
+      "created_at": "2025-11-01T11:09:37"
+    },
+    {
+      "index": 201,
+      "id": "115a4b92-622a-466f-9274-39a03f8a0c33",
+      "title": "\u4e2d\u5171\u4e8c\u5341\u5c4a\u56db\u4e2d\u5168\u4f1a\u516c\u62a5\uff1a\u5341\u4e94\u4e94\u89c4\u5212",
+      "is_owner": true,
+      "created_at": "2025-11-01T10:32:25"
+    },
+    {
+      "index": 202,
+      "id": "c8bb2fdf-0113-4f00-b9fe-24cae113dcf5",
+      "title": "\u534f\u4f5c\u5b66\u4e60\u4e2d\u4eba\u5de5\u667a\u80fd\u5e94\u7528\u7684\u63a7\u5236\u8bba\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-10-31T08:26:35"
+    },
+    {
+      "index": 203,
+      "id": "1132f126-709b-42d7-914f-7cf0f33a9f49",
+      "title": "NEOLAF\u6559\u80b2AI\u5546\u4e1a\u6a21\u5f0f\u7b56\u7565",
+      "is_owner": true,
+      "created_at": "2025-10-27T02:35:33"
+    },
+    {
+      "index": 204,
+      "id": "2744fb74-a383-4c9b-83f9-40c2dca04750",
+      "title": "OpenAI \u5f00\u53d1\u8005\u65e5 2025 \u4e3b\u9898\u6f14\u8bb2",
+      "is_owner": true,
+      "created_at": "2025-10-25T06:32:27"
+    },
+    {
+      "index": 205,
+      "id": "4f713753-510d-426e-89c1-c8ad2230ee66",
+      "title": "\u56e0\u679c\u54f2\u5b66\u7814\u8ba8\u4f1a",
+      "is_owner": true,
+      "created_at": "2025-10-24T22:43:33"
+    },
+    {
+      "index": 206,
+      "id": "0bdc59d4-28ab-46f4-ad65-71ace63fbba2",
+      "title": "\u6570\u5b57\u5316\u9879\u76ee\u96c6\u7fa4\u590d\u6742\u7cfb\u7edf\u7ba1\u7406",
+      "is_owner": true,
+      "created_at": "2025-10-24T07:46:51"
+    },
+    {
+      "index": 207,
+      "id": "4a63f763-a54e-43b2-9e07-856f4b3eca26",
+      "title": "\u7ec4\u5408\u6027\u8303\u7574\u8bba\u4e03\u8bb2",
+      "is_owner": true,
+      "created_at": "2025-10-24T07:43:00"
+    },
+    {
+      "index": 208,
+      "id": "9a5190c3-fa5c-4b5f-b3e0-c4cf261937b1",
+      "title": "Neural, Symbolic, and the Granularity Continuum",
+      "is_owner": true,
+      "created_at": "2025-10-21T21:57:02"
+    },
+    {
+      "index": 209,
+      "id": "fc54e393-3b30-42db-b980-9865765059c8",
+      "title": "The Cognitive Core of AGI and Learning",
+      "is_owner": true,
+      "created_at": "2025-10-21T18:12:57"
+    },
+    {
+      "index": 210,
+      "id": "c541dc81-6251-4d31-812f-99b7e76b1498",
+      "title": "phase transition",
+      "is_owner": true,
+      "created_at": "2025-10-20T23:41:51"
+    },
+    {
+      "index": 211,
+      "id": "59a8191b-2b7d-4e0a-9cfa-312fadbf4a3c",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-10-18T21:10:26"
+    },
+    {
+      "index": 212,
+      "id": "73b00d42-b328-4693-bbd1-8068ea56297b",
+      "title": "Human-Machine Communication Research: A Thematic Review",
+      "is_owner": true,
+      "created_at": "2025-10-17T22:36:37"
+    },
+    {
+      "index": 213,
+      "id": "c34231b6-b676-4b9e-9887-e452b58445d6",
+      "title": "\u51fd\u5b50\u8bba\uff1a\u7edf\u4e00\u5b66\u4e60\u7684\u8303\u7574\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-10-17T21:54:23"
+    },
+    {
+      "index": 214,
+      "id": "ca81f818-8706-43f4-bf92-462fadb05e1e",
+      "title": "\u88f8\u9f39\u9f20cGAS\u589e\u5f3aDNA\u4fee\u590d\u4e0e\u5ef6\u7f13\u8870\u8001",
+      "is_owner": true,
+      "created_at": "2025-10-11T14:58:33"
+    },
+    {
+      "index": 215,
+      "id": "c1d10eb3-4852-4938-b0f4-1f13d637f413",
+      "title": "\u6570\u5b57\u4eba\u589e\u5f3a\u5f55\u64ad\u8bfe\u7684\u4e2a\u6027\u5316\u4e92\u52a8\u5b66\u4e60",
+      "is_owner": true,
+      "created_at": "2025-10-10T15:56:08"
+    },
+    {
+      "index": 216,
+      "id": "0c263dff-295c-4bf2-bb73-cbededa632d5",
+      "title": "Brockman\u8bbaAGI\u3001Sora 2\u4e0e\u8ba1\u7b97\u74f6\u9888",
+      "is_owner": true,
+      "created_at": "2025-10-10T15:27:22"
+    },
+    {
+      "index": 217,
+      "id": "298af7d4-7f8e-4c74-9f9c-caa22b6d136a",
+      "title": "Double Operadic Systems Theory",
+      "is_owner": true,
+      "created_at": "2025-10-10T08:16:18"
+    },
+    {
+      "index": 218,
+      "id": "99af5eb3-7147-4fb8-98bf-2728f0632e82",
+      "title": "Self-Reference, Dynamics, and Emergent Intelligence",
+      "is_owner": true,
+      "created_at": "2025-10-09T11:19:17"
+    },
+    {
+      "index": 219,
+      "id": "6497529d-7aa6-413c-96c9-8b5854c94922",
+      "title": "Symbiotic Intelligence and the AI+X Curriculum Model",
+      "is_owner": true,
+      "created_at": "2025-10-08T23:37:14"
+    },
+    {
+      "index": 220,
+      "id": "ca800f1c-fd35-4b8c-a8be-68212eca2ada",
+      "title": "\u4ee3\u7801\u9a71\u52a8\u7684\u6559\u5b66\u667a\u80fd\u4f53\u5e94\u7528",
+      "is_owner": true,
+      "created_at": "2025-10-08T20:42:23"
+    },
+    {
+      "index": 221,
+      "id": "ce061799-40a3-48bf-b616-71aac0beab39",
+      "title": "\u7ebf\u6027\u65f6\u95f4\u903b\u8f91\u4e0e\u7cfb\u7edf\u884c\u4e3a\u89c4\u8303",
+      "is_owner": true,
+      "created_at": "2025-10-08T07:43:27"
+    },
+    {
+      "index": 222,
+      "id": "69f01680-de54-4ed3-a31f-d30b8cc8f85e",
+      "title": "\u57fa\u4e8e\u6a21\u578b\u7684\u7cfb\u7edf\u5de5\u7a0b\u7684\u6570\u5b66\u57fa\u7840",
+      "is_owner": true,
+      "created_at": "2025-10-06T08:50:48"
+    },
+    {
+      "index": 223,
+      "id": "b2df7068-ab76-46a0-aec9-afc610996b56",
+      "title": "\u4eba\u673a\u6cdb\u5316\u5bf9\u9f50\u7814\u7a76",
+      "is_owner": true,
+      "created_at": "2025-10-05T17:47:26"
+    },
+    {
+      "index": 224,
+      "id": "fd407317-8652-4d36-a621-5c03f759ff38",
+      "title": "\u8ba4\u77e5\u5de5\u5177\uff1a\u4f7f\u65e0\u5f62\u53ef\u89c1",
+      "is_owner": true,
+      "created_at": "2025-10-05T17:18:26"
+    },
+    {
+      "index": 225,
+      "id": "ab507b40-5a5a-474c-8c20-40bd042981a0",
+      "title": "Dockling: \u591a\u6587\u4ef6RAG\u6570\u636e\u51c6\u5907\u4e0e\u5206\u5757",
+      "is_owner": true,
+      "created_at": "2025-10-05T17:11:45"
+    },
+    {
+      "index": 226,
+      "id": "6a2cf0e3-6d22-414f-9ea0-85dbfaae5b2e",
+      "title": "\u6570\u5b66\u7814\u7a76\u7684\u672a\u6765\u4e0e\u6280\u672f\u5e94\u7528",
+      "is_owner": true,
+      "created_at": "2025-10-04T17:45:48"
+    },
+    {
+      "index": 227,
+      "id": "b7951347-ce5c-4506-868e-f63a2bedbeaa",
+      "title": "\u5fc3\u667a\u8ba1\u7b97\u7406\u8bba\u4e0e\u56fe\u7075\u673a",
+      "is_owner": true,
+      "created_at": "2025-10-03T18:35:07"
+    },
+    {
+      "index": 228,
+      "id": "a4a65923-d53a-4f73-9916-1d477a7dbd63",
+      "title": "\u751f\u547d\u7684\u4e94\u5927\u6838\u5fc3\u7406\u5ff5",
+      "is_owner": true,
+      "created_at": "2025-10-03T18:29:48"
+    },
+    {
+      "index": 229,
+      "id": "694d0c20-5fea-4176-b830-fbffe39732ce",
+      "title": "Claude 4.5 Sonnet\uff1a\u8d85\u8d8a ChatGPT \u7684 AI \u7f16\u7a0b\u5229\u5668",
+      "is_owner": true,
+      "created_at": "2025-10-03T17:05:28"
+    },
+    {
+      "index": 230,
+      "id": "21e926dd-73ed-4ece-bc18-bc088f6b9a51",
+      "title": "AirPods\u7528\u6237\u6307\u5357\u4e0e\u64cd\u4f5c\u8be6\u89e3",
+      "is_owner": true,
+      "created_at": "2025-10-03T12:17:11"
+    },
+    {
+      "index": 231,
+      "id": "dc716d10-5c5d-46d4-86a2-e4030336f30d",
+      "title": "\u5927\u6a21\u578b\u98de\u8dc3\uff1aClaude Sonnet 4.5 \u4e0e\u901a\u7528\u4eba\u5de5\u667a\u80fd\u524d\u666f",
+      "is_owner": true,
+      "created_at": "2025-10-02T21:16:37"
+    },
+    {
+      "index": 232,
+      "id": "8e97e947-d38b-46f8-8fe0-91facef7c37d",
+      "title": "LearnLM\uff1a\u8d4b\u80fd\u6559\u80b2\u7684Gemini\u63d0\u793a\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-10-02T18:05:56"
+    },
+    {
+      "index": 233,
+      "id": "fc41034a-2de8-4e0c-b51d-a1fe6f4c4360",
+      "title": "\u5f3a\u5316\u5b66\u4e60\u521b\u59cb\u4eba\u8c08\u5927\u578b\u8bed\u8a00\u6a21\u578b",
+      "is_owner": true,
+      "created_at": "2025-09-30T09:19:28"
+    },
+    {
+      "index": 234,
+      "id": "08de66ad-9483-4b5c-9548-84c3e9bc8115",
+      "title": "\u52a8\u529b\u7cfb\u7edf\u4e0e\u590d\u5408\u6a21\u5f0f",
+      "is_owner": true,
+      "created_at": "2025-09-29T13:42:22"
+    },
+    {
+      "index": 235,
+      "id": "f9fa7d3d-a9eb-4c9b-b528-314aae9bdde7",
+      "title": "AI+X\u5171\u751f\u667a\u80fd\u6559\u80b2\u65b9\u6848\u4e0e\u6559\u5e08\u53d1\u5c55",
+      "is_owner": true,
+      "created_at": "2025-09-29T07:37:48"
+    },
+    {
+      "index": 236,
+      "id": "e497877d-de92-4d9c-b2cc-0cf169f0c81b",
+      "title": "\u4eba\u5de5\u667a\u80fd\u89e3\u8bfb\u751f\u547d\u8bed\u8a00\uff1a\u751f\u7269\u5b66\u65b0\u524d\u6cbf",
+      "is_owner": true,
+      "created_at": "2025-09-28T21:43:24"
+    },
+    {
+      "index": 237,
+      "id": "1a04a12e-ce60-42fa-bf59-1322970c6519",
+      "title": "\u793e\u4ea4\u7f51\u7edc\u5f71\u54cd\u529b\u6700\u5927\u5316\u7814\u7a76",
+      "is_owner": true,
+      "created_at": "2025-09-27T07:06:31"
+    },
+    {
+      "index": 238,
+      "id": "041bfce0-81e4-44a2-ac79-36126f6df698",
+      "title": "\u4eba\u673a\u4ea4\u4e92\u4e2d\u5927\u578b\u8bed\u8a00\u6a21\u578b\u7684\u62df\u4eba\u5316\u8bbe\u8ba1",
+      "is_owner": true,
+      "created_at": "2025-09-26T23:22:11"
+    },
+    {
+      "index": 239,
+      "id": "a0dd51db-e25f-40c7-bb64-5d767e570db5",
+      "title": "P3394 \u901a\u7528\u4ee3\u7406\u6d88\u606f\u89c4\u8303",
+      "is_owner": true,
+      "created_at": "2025-09-26T19:08:20"
+    },
+    {
+      "index": 240,
+      "id": "9211ae69-ef80-4d2f-8812-c2d5b88f30e4",
+      "title": "\u7fa4\u8bba\u5f69\u56fe\u7248",
+      "is_owner": true,
+      "created_at": "2025-09-24T20:35:33"
+    },
+    {
+      "index": 241,
+      "id": "1783dae1-b880-400c-85ea-4bbb7e604965",
+      "title": "Building an n8n AI Agent with Supabase and Postgres",
+      "is_owner": true,
+      "created_at": "2025-09-24T11:22:35"
+    },
+    {
+      "index": 242,
+      "id": "699b4610-6def-4e9f-a005-c0e1b06abee8",
+      "title": "\u6c14\u5019\u91d1\u878d\u98ce\u9669\u7684\u590d\u6742\u7cfb\u7edf\u5efa\u6a21",
+      "is_owner": true,
+      "created_at": "2025-09-22T07:31:33"
+    },
+    {
+      "index": 243,
+      "id": "66d601a3-79f1-491c-ba46-2880bd942474",
+      "title": "\u8303\u7574\u8bba\u5728\u610f\u8bc6\u79d1\u5b66\u4e2d\u7684\u5e94\u7528\u4e0e\u6311\u6218",
+      "is_owner": true,
+      "created_at": "2025-09-22T07:19:12"
+    },
+    {
+      "index": 244,
+      "id": "37ed1406-96b5-48d3-b573-0054a1e2b554",
+      "title": "\u67e5\u7406\u00b7\u79d1\u514b\u7684\u8ffd\u601d\u4e0e\u9057\u4ea7",
+      "is_owner": true,
+      "created_at": "2025-09-21T23:54:54"
+    },
+    {
+      "index": 245,
+      "id": "e1a7b1d8-9f4b-4b1e-bd0b-bbfc42f69b14",
+      "title": "\u7cfb\u7edf\u8bba\u7684\u53cc\u91cd\u7b97\u5b50\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-09-21T16:42:07"
+    },
+    {
+      "index": 246,
+      "id": "b3cf3158-5747-4605-aaa7-b89d0f342ea1",
+      "title": "\u8303\u7574\u8bba\u5728\u610f\u8bc6\u79d1\u5b66\u4e2d\u7684\u5e94\u7528",
+      "is_owner": true,
+      "created_at": "2025-09-21T11:10:13"
+    },
+    {
+      "index": 247,
+      "id": "659eadd5-f8ec-48d9-87fc-260d89495b24",
+      "title": "\u533b\u5b66\u57fa\u7840\u7684\u8ba1\u7b97\u5f62\u5f0f\u5316",
+      "is_owner": true,
+      "created_at": "2025-09-21T10:32:14"
+    },
+    {
+      "index": 248,
+      "id": "be2e4068-797c-4a90-8ae3-33742aba71ba",
+      "title": "\u5b9e\u65f6\u7d20\u6570\u53d1\u751f\u5668\u7684\u8702\u7a9d\u81ea\u52a8\u673a\u6784\u9020",
+      "is_owner": true,
+      "created_at": "2025-09-21T09:53:17"
+    },
+    {
+      "index": 249,
+      "id": "1711407d-5864-4df9-b811-0839b7398588",
+      "title": "\u4eba\u5de5\u667a\u80fd\u4e0e\u54a8\u8be2\u4e1a\u7684\u98a0\u8986\u548c\u6f14\u53d8",
+      "is_owner": true,
+      "created_at": "2025-09-21T07:20:07"
+    },
+    {
+      "index": 250,
+      "id": "a50d6af0-caf1-4dce-8223-7cb9a6624ccd",
+      "title": "\u793e\u4ea4\u5a92\u4f53\u667a\u80fd\u4fe1\u606f\u4f20\u64ad\u6a21\u578b\u4e0e\u65b9\u6cd5",
+      "is_owner": true,
+      "created_at": "2025-09-19T22:15:56"
+    },
+    {
+      "index": 251,
+      "id": "a529cca9-ed4b-4172-8f75-419fcfccdf16",
+      "title": "\u6743\u529b\u5931\u8861\u4e0e\u9053\u5fb7\u8150\u8d25",
+      "is_owner": true,
+      "created_at": "2025-09-19T15:36:26"
+    },
+    {
+      "index": 252,
+      "id": "1a0bfcdc-9c93-4015-908b-e67e2bb8c19e",
+      "title": "\u91cd\u6574\u5316\u7fa4\u5206\u6790\u5728\u975e\u7ebf\u6027\u7269\u7406\u4e2d\u7684\u5e94\u7528",
+      "is_owner": true,
+      "created_at": "2025-09-19T02:04:50"
+    },
+    {
+      "index": 253,
+      "id": "bf089232-97e3-4552-9fc9-24a1a7711fc7",
+      "title": "ChatGPT \u7528\u6237\u884c\u4e3a\u5206\u6790\u62a5\u544a",
+      "is_owner": true,
+      "created_at": "2025-09-16T07:50:10"
+    },
+    {
+      "index": 254,
+      "id": "b5594644-4c79-4858-b114-50a01ba0be54",
+      "title": "Neurodiversity-Informed Care for Clinical Providers",
+      "is_owner": true,
+      "created_at": "2025-09-16T00:26:46"
+    },
+    {
+      "index": 255,
+      "id": "c15822cb-41e2-43f8-a9f5-fece7da8eb8f",
+      "title": "Unraveling AI Image and Video Diffusion Models",
+      "is_owner": true,
+      "created_at": "2025-09-15T09:47:11"
+    },
+    {
+      "index": 256,
+      "id": "90c1997c-158b-4dc7-ad91-a6129a948fae",
+      "title": "\u603b\u4e66\u8bb0\u56de\u4fe1\u6307\u5f15\u6559\u5e08\u961f\u4f0d\u9ad8\u8d28\u91cf\u53d1\u5c55",
+      "is_owner": true,
+      "created_at": "2025-09-15T09:46:49"
+    },
+    {
+      "index": 257,
+      "id": "360cd161-0b99-465c-b32d-ea2c7ecac616",
+      "title": "The Robotics Revolution: Sergey Levine on Physical Intelligence",
+      "is_owner": true,
+      "created_at": "2025-09-14T00:03:46"
+    },
+    {
+      "index": 258,
+      "id": "fe8212ff-0d42-4084-a089-c4563f46348a",
+      "title": "\u4eba\u5de5\u667a\u80fd\u4e0e\u79d1\u5b66\u7684\u9ec4\u91d1\u65f6\u4ee3",
+      "is_owner": true,
+      "created_at": "2025-09-13T23:44:19"
+    },
+    {
+      "index": 259,
+      "id": "422a9655-4702-4ef5-84a2-95ce1e1c9ac9",
+      "title": "\u8bed\u8a00\u6a21\u578b\u6587\u672c\u7c7b\u522b\u7684\u91cf\u7ea7",
+      "is_owner": true,
+      "created_at": "2025-09-13T23:40:43"
+    },
+    {
+      "index": 260,
+      "id": "d45e5d1c-c69b-437a-bfa9-88ffe46e918e",
+      "title": "\u8bed\u8a00\u6a21\u578b\u6587\u672c\u7c7b\u522b\u7684\u91cf\u7ea7",
+      "is_owner": true,
+      "created_at": "2025-09-13T11:48:00"
+    },
+    {
+      "index": 261,
+      "id": "38057cd1-ab5a-45ca-84d1-ef8f99cf77a7",
+      "title": "Quantum Physics for Algebraic Statistics and Language",
+      "is_owner": true,
+      "created_at": "2025-09-13T11:26:33"
+    },
+    {
+      "index": 262,
+      "id": "06f2f569-71e2-4b5c-ba10-ff315e9b3434",
+      "title": "Siri\u8054\u5408\u521b\u59cb\u4eba\u8bbaAI\u53d1\u5c55\u4e0e\u672a\u6765\u8303\u5f0f",
+      "is_owner": true,
+      "created_at": "2025-09-12T13:48:34"
+    },
+    {
+      "index": 263,
+      "id": "336984f5-d7df-413a-aea9-a86b6755b885",
+      "title": "\u51ef\u8fbe\uff1a\u5bb6\u5ead\u5173\u7231\u4e0e\u4e13\u4e1a\u652f\u6301",
+      "is_owner": true,
+      "created_at": "2025-09-12T13:30:17"
+    },
+    {
+      "index": 264,
+      "id": "9115c269-58cb-45e6-aa45-dece52fb644d",
+      "title": "AI\u8d85\u7814\u7a76\u5458\uff1a\u82af\u7247\u3001\u67b6\u6784\u4e0eAI\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-09-11T08:48:26"
+    },
+    {
+      "index": 265,
+      "id": "f042b87c-4f55-43ae-91a3-50edaa407832",
+      "title": "\u590d\u6742\u6027\u3001\u80fd\u52a8\u6027\u4e0e\u4fe1\u606f",
+      "is_owner": true,
+      "created_at": "2025-09-10T22:12:10"
+    },
+    {
+      "index": 266,
+      "id": "531f6ab3-e579-464e-a8f9-7641331b3b9b",
+      "title": "\u7528\u601d\u60f3\u5b9e\u9a8c\u7406\u89e3\u7fa4\u8bba",
+      "is_owner": true,
+      "created_at": "2025-09-10T21:37:01"
+    },
+    {
+      "index": 267,
+      "id": "5ab729d8-d385-4363-be8f-681860fb8822",
+      "title": "AI's Transformative Future: Innovation and Impact Beyond 2035",
+      "is_owner": true,
+      "created_at": "2025-09-10T20:01:42"
+    },
+    {
+      "index": 268,
+      "id": "7be161b7-3fa3-4bd5-80c1-2425d2cc2d0b",
+      "title": "Continuous Thought Machines: Biologically Inspired AI",
+      "is_owner": true,
+      "created_at": "2025-09-10T07:30:39"
+    },
+    {
+      "index": 269,
+      "id": "77b14397-30a3-42c4-be61-c8ee30a1be62",
+      "title": "Generalized Agent Theory: Unifying Physics and Intelligence",
+      "is_owner": true,
+      "created_at": "2025-09-08T18:21:24"
+    },
+    {
+      "index": 270,
+      "id": "47e8bf99-7a3d-4dd5-9d85-2bc3513915b8",
+      "title": "How to treat AI as your partner",
+      "is_owner": false,
+      "created_at": "2025-09-08T17:54:27"
+    },
+    {
+      "index": 271,
+      "id": "cc8b29fb-c498-47a1-8d9f-d134e6fa4d88",
+      "title": "LLM\u65f6\u4ee3\u4eba\u673a\u4ea4\u4e92\u8303\u5f0f\u53d8\u9769",
+      "is_owner": true,
+      "created_at": "2025-09-08T17:41:33"
+    },
+    {
+      "index": 272,
+      "id": "4ba3fc44-e2f3-46f3-a245-eec1f4a36a37",
+      "title": "\u4eba\u5de5\u667a\u80fd\u4e0e\u7ecf\u6d4e\u8f6c\u578b\uff1a\u673a\u9047\u4e0e\u6311\u6218",
+      "is_owner": true,
+      "created_at": "2025-09-08T17:31:19"
+    },
+    {
+      "index": 273,
+      "id": "50ef81c3-9f3d-4f41-b924-204da5f35932",
+      "title": "\u667a\u80fd\u5b89\u5168\uff1a\u98ce\u9669\u3001\u9884\u6d4b\u4e0e\u5408\u4f5c",
+      "is_owner": true,
+      "created_at": "2025-09-08T17:23:08"
+    },
+    {
+      "index": 274,
+      "id": "826ec8a5-69ee-48f4-a68f-701d81077f1d",
+      "title": "\u65bd\u5bc6\u7279\uff1a\u901a\u7528\u4eba\u5de5\u667a\u80fd\u4e0e\u4eba\u7c7b\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-09-08T17:17:48"
+    },
+    {
+      "index": 275,
+      "id": "91a1a3a5-0bf2-48eb-8e08-7b932da842c5",
+      "title": "\u53ef\u9760 LLM \u5e94\u7528\u7684\u5341\u4e8c\u8981\u7d20\u4ee3\u7406\u6a21\u5f0f",
+      "is_owner": true,
+      "created_at": "2025-09-08T15:30:05"
+    },
+    {
+      "index": 276,
+      "id": "b8b48c47-70cc-4bab-9f6f-6f8357c72341",
+      "title": "\u7269\u7406\u5b66\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u610f\u8bc6\u7684\u878d\u5408",
+      "is_owner": true,
+      "created_at": "2025-09-08T14:17:39"
+    },
+    {
+      "index": 277,
+      "id": "1ccd0ae2-1aa1-4494-9b11-dcd988b02a2f",
+      "title": "\u8d6b\u62c9\u5229\u8c08\u4ee5\u8272\u5217\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u4eba\u7c7b\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-09-08T14:11:19"
+    },
+    {
+      "index": 278,
+      "id": "a49607e0-5e42-4794-8bc1-4c9e052702f2",
+      "title": "\u7cfb\u7edf\u79d1\u5b66\u524d\u6cbf\u8bfe\u7a0b\u7b14\u8bb0\uff08\u4e00\u81f3\u4e09\u8bb2\uff09",
+      "is_owner": true,
+      "created_at": "2025-09-07T09:57:01"
+    },
+    {
+      "index": 279,
+      "id": "acef7567-6331-4100-9ebf-4fdcaaa49212",
+      "title": "A Mathematical Theory of Intentional Systems",
+      "is_owner": true,
+      "created_at": "2025-09-06T18:04:30"
+    },
+    {
+      "index": 280,
+      "id": "08ed3905-c3c0-4308-a28c-d6d7c1947e12",
+      "title": "\u751f\u6210\u6a21\u578b\u4e2d\u7684\u5fae\u5206\u51e0\u4f55",
+      "is_owner": true,
+      "created_at": "2025-09-06T14:37:13"
+    },
+    {
+      "index": 281,
+      "id": "a1a3b423-5ece-4a75-ab23-9d5abf1ff4aa",
+      "title": "Functorism: A Research Roadmap for Intelligence and Consciousness",
+      "is_owner": true,
+      "created_at": "2025-09-04T12:39:25"
+    },
+    {
+      "index": 282,
+      "id": "78d41077-0375-41e5-a154-606956070045",
+      "title": "\u8bb0\u5fc6\u6096\u8bba\uff1aAI\u65f6\u4ee3\u7684\u77e5\u8bc6\u9700\u6c42",
+      "is_owner": true,
+      "created_at": "2025-09-04T08:39:09"
+    },
+    {
+      "index": 283,
+      "id": "13aea740-1282-4b67-975e-c985a9499f36",
+      "title": "\u683c\u5170\u8bfa\u7ef4\u7279\u5f31\u5173\u7cfb\u7406\u8bba\u7684\u6269\u6563\u7f51\u7edc\u7814\u7a76",
+      "is_owner": true,
+      "created_at": "2025-09-03T08:25:15"
+    },
+    {
+      "index": 284,
+      "id": "b4903576-1fc4-47f2-b9ca-192c21903d39",
+      "title": "\u4eba\u5de5\u667a\u80fd\uff1a\u5d1b\u8d77\u3001\u6311\u6218\u4e0e\u8c2c\u8bef",
+      "is_owner": true,
+      "created_at": "2025-09-03T07:57:21"
+    },
+    {
+      "index": 285,
+      "id": "d3f8933c-30c1-4696-8846-3830b32e90fb",
+      "title": "\u5b58\u6d41\u91cf\u4e00\u81f4\u7684\u591a\u4e3b\u4f53\u6a21\u578b\uff1a\u5b8f\u89c2\u7ecf\u6d4e\u5efa\u6a21\u65b0\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-09-01T16:42:37"
+    },
+    {
+      "index": 286,
+      "id": "5001816c-f290-440d-a10a-9cb1889cfa3d",
+      "title": "\u5a5a\u59fb\u6210\u957f\u8425\u8bfe\u7a0b\u7eb2\u8981",
+      "is_owner": true,
+      "created_at": "2025-09-01T16:32:43"
+    },
+    {
+      "index": 287,
+      "id": "4b72bc61-64f7-4f2d-a6e4-ab4724032e89",
+      "title": "\u4e07\u4ebf\u7f8e\u5143AI\u9769\u547d\uff1a\u7ea2\u6749\u8d44\u672c\u6d1e\u5bdf\u4e0e\u6295\u8d44\u8d8b\u52bf",
+      "is_owner": true,
+      "created_at": "2025-08-30T00:50:17"
+    },
+    {
+      "index": 288,
+      "id": "b3cd7287-1448-4689-96c8-7fd0f63b3d57",
+      "title": "\u6a61\u6811\u67b6\u6784\uff1a\u6e90\u4e8e\u7ecf\u9a8c\u7684\u8d85\u7ea7\u667a\u80fd\u613f\u666f",
+      "is_owner": true,
+      "created_at": "2025-08-29T19:57:31"
+    },
+    {
+      "index": 289,
+      "id": "113d71aa-fc3f-4fef-8143-57e772696e34",
+      "title": "\u610f\u8bc6\u7684\u4e3b\u52a8\u63a8\u7406\u4e0e\u7f8e\u5999\u5faa\u73af\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-08-29T17:54:20"
+    },
+    {
+      "index": 290,
+      "id": "8e7a2e64-9bc7-4105-9b24-214ddea155ce",
+      "title": "SAP S/4HANA \u5b89\u5168\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-08-28T23:29:28"
+    },
+    {
+      "index": 291,
+      "id": "7d2b1155-0ed7-4d98-88d4-088cb694f4ce",
+      "title": "\u8bb0\u5fc6\u5373\u4ee3\u7406\uff1a\u81ea\u9002\u5e94\u4fe1\u606f\u4e0e\u751f\u7269\u53ef\u5851\u6027",
+      "is_owner": true,
+      "created_at": "2025-08-28T16:20:35"
+    },
+    {
+      "index": 292,
+      "id": "b5324e77-0621-4ce0-998d-7a3e2e223a34",
+      "title": "\u4e3b\u52a8\u63a8\u65adAI\u4e0e\u672a\u6765\u56e2\u961f\u6f14\u53d8",
+      "is_owner": true,
+      "created_at": "2025-08-27T18:42:46"
+    },
+    {
+      "index": 293,
+      "id": "505ea25a-d9ba-4e6c-bef2-e056f3adb8b4",
+      "title": "\u4ece\u8303\u7574\u7cfb\u7edf\u8bba\u5230\u8303\u7574\u63a7\u5236\u8bba",
+      "is_owner": true,
+      "created_at": "2025-08-27T18:30:06"
+    },
+    {
+      "index": 294,
+      "id": "ca489ff0-fab6-47c1-a62d-93cc3f8e4873",
+      "title": "\u6ca1\u6709\u81ea\u7531\u610f\u5fd7",
+      "is_owner": true,
+      "created_at": "2025-08-27T18:21:18"
+    },
+    {
+      "index": 295,
+      "id": "d9a3ded4-675b-4aec-9d55-97e8ac4acc08",
+      "title": "\u5fae\u8f6fAI\u9996\u5e2d\u6267\u884c\u5b98\uff1a\u4f60\u8fd8\u6ca1\u51c6\u5907\u597d\u7684AI\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-08-26T16:06:01"
+    },
+    {
+      "index": 296,
+      "id": "aca8088d-4667-40ba-94c3-def6b2fad716",
+      "title": "\u65bd\u5bc6\u7279\u8b66\u793a\uff1a\u4eba\u5de5\u667a\u80fd\u7684\u5d1b\u8d77\u4e0e\u672a\u6765\u5371\u673a",
+      "is_owner": true,
+      "created_at": "2025-08-26T16:01:10"
+    },
+    {
+      "index": 297,
+      "id": "ea60ed92-fecd-45ee-8c2c-6901c2410f6d",
+      "title": "\u7c73\u83b1\uff1a\u81ea\u7531\u3001\u7ecf\u6d4e\u4e0e\u53cd\u8150",
+      "is_owner": true,
+      "created_at": "2025-08-24T23:24:47"
+    },
+    {
+      "index": 298,
+      "id": "8a2ce633-62cf-4909-a14f-fedcef00c816",
+      "title": "\u7528\u4e8e\u751f\u6210\u5f0f\u4eba\u5de5\u667a\u80fd\u548c\u5927\u578b\u8bed\u8a00\u6a21\u578b\u7684\u62d3\u6251\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-08-24T23:23:57"
+    },
+    {
+      "index": 299,
+      "id": "06b91e37-d887-4c59-9b0a-d88462b13509",
+      "title": "\u5851\u9020\u4eba\u5de5\u667a\u80fd\u65f6\u4ee3\u56fd\u5bb6\u5b89\u5168\u7684\u84dd\u56fe",
+      "is_owner": true,
+      "created_at": "2025-08-24T11:55:24"
+    },
+    {
+      "index": 300,
+      "id": "78e682b0-9121-4b00-8e0e-f569b3c7869f",
+      "title": "Meta Chain-of-Thought Reasoning in LLMs",
+      "is_owner": true,
+      "created_at": "2025-08-24T10:20:12"
+    },
+    {
+      "index": 301,
+      "id": "96ee5936-2f5c-4e83-b86c-32e9b2c39728",
+      "title": "OECD Learning Compass 2030: Education for Well-being and the Future",
+      "is_owner": true,
+      "created_at": "2025-08-24T10:20:03"
+    },
+    {
+      "index": 302,
+      "id": "61e747e3-c6d4-42f0-b6eb-79098dffd69e",
+      "title": "Demis Hassabis: AI, Games, and Human Potential",
+      "is_owner": true,
+      "created_at": "2025-08-22T16:26:19"
+    },
+    {
+      "index": 303,
+      "id": "2a444541-6ab5-4b46-897e-edf3314f2f6c",
+      "title": "\u666e\u904d\u6027\uff1a\u4ece\u590d\u6742\u6027\u5230\u79e9\u5e8f",
+      "is_owner": true,
+      "created_at": "2025-08-22T16:25:42"
+    },
+    {
+      "index": 304,
+      "id": "a173baed-00f9-466d-8fab-02c9901bd093",
+      "title": "\u79d1\u5b66\u7a81\u7834\u4e2d\u7684\u6301\u7eed\u6027\u98a0\u8986",
+      "is_owner": true,
+      "created_at": "2025-08-22T07:15:19"
+    },
+    {
+      "index": 305,
+      "id": "27a5b216-edfb-4e07-8e1f-1e3e2884e401",
+      "title": "\u590d\u6742\u7cfb\u7edf\u53cc\u5411\u56e0\u679c\u52a8\u6001\u7406\u8bba",
+      "is_owner": true,
+      "created_at": "2025-08-21T00:57:29"
+    },
+    {
+      "index": 306,
+      "id": "133a5fb5-49a2-42e9-a8c4-456e860cbe9a",
+      "title": "GPT-5\uff1aOpenAI\u7814\u7a76\u3001\u5f00\u6e90\u4e0e\u672a\u6765\u667a\u80fd\u4f53",
+      "is_owner": true,
+      "created_at": "2025-08-21T00:57:10"
+    },
+    {
+      "index": 307,
+      "id": "aabc604b-1280-47f8-8733-aa7ab97ebe00",
+      "title": "AIasMe: \u6253\u9020\u4f60\u7684\u6570\u5b57\u5206\u8eab",
+      "is_owner": true,
+      "created_at": "2025-08-21T00:52:36"
+    },
+    {
+      "index": 308,
+      "id": "b600e082-b247-40f9-96da-d19ce40c69b8",
+      "title": "AI\u65f6\u4ee3\u4e0b\u7684\u7814\u7a76\u751f\u6559\u80b2\u4e0e\u804c\u4e1a\u53d1\u5c55",
+      "is_owner": true,
+      "created_at": "2025-08-19T20:49:49"
+    },
+    {
+      "index": 309,
+      "id": "a7adbb61-7539-4b89-ab52-7e834439bc0d",
+      "title": "\u63a8\u7406\u62d3\u6251\uff1a\u5927\u578b\u6a21\u578b\u7406\u89e3",
+      "is_owner": true,
+      "created_at": "2025-08-16T20:55:59"
+    },
+    {
+      "index": 310,
+      "id": "51aab2e2-8fa1-437a-90d1-d5755166c9e9",
+      "title": "\u89e3\u56f0\u4e4b\u9053\uff1a\u590d\u6742\u4e16\u754c\u7684\u590d\u6742\u95ee\u9898\u89e3\u51b3\u7b56\u7565",
+      "is_owner": true,
+      "created_at": "2025-08-16T10:51:37"
+    },
+    {
+      "index": 311,
+      "id": "2ad09fde-19e7-4da5-bd8d-44cfad69e21d",
+      "title": "Claude Code \u6700\u4f73\u5b9e\u8df5\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-08-07T19:33:45"
+    },
+    {
+      "index": 312,
+      "id": "f068eb18-fb06-4cff-858b-fc241c4e9259",
+      "title": "AI+X \u6559\u5b66\uff1a\u8bfe\u7a0b\u91cd\u6784\u4e0e\u5b9e\u8df5\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-08-07T19:28:25"
+    },
+    {
+      "index": 313,
+      "id": "b77dc1a9-553f-4e83-bfa9-3b516434b9da",
+      "title": "Invention Of The Lightbulb",
+      "is_owner": false,
+      "created_at": "2025-07-26T17:56:20"
+    },
+    {
+      "index": 314,
+      "id": "933f84b0-9551-4b4a-a3b7-97b9cc80eb5a",
+      "title": "\u4ee5\u65b0\u89c4\u8303\u7f16\u7a0b\uff1a\u4ee3\u7801\u4e0e\u6c9f\u901a\u7684\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-07-25T14:48:34"
+    },
+    {
+      "index": 315,
+      "id": "650a595f-c70c-4eca-8275-30c4aa094501",
+      "title": "AI\u767e\u5b9d\u7bb1\uff1a\u667a\u80fd\u5e94\u7528\u5168\u666f\u6307\u5357",
+      "is_owner": true,
+      "created_at": "2025-07-22T15:24:54"
+    },
+    {
+      "index": 316,
+      "id": "59c334dd-2ef6-4996-b472-773e067ba767",
+      "title": "\u6559\u80b2\u795e\u7ecf\u7b26\u53f7\u667a\u80fd\u4f53\uff1a\u6846\u67b6\u4e0e\u5e94\u7528",
+      "is_owner": true,
+      "created_at": "2025-07-22T15:04:01"
+    },
+    {
+      "index": 317,
+      "id": "9116742e-7ac6-4033-be37-af5f4b8a29a8",
+      "title": "\u8f6f\u4ef63.0\uff1a\u7f16\u7a0b\u8303\u5f0f\u65b0\u7eaa\u5143",
+      "is_owner": false,
+      "created_at": "2025-07-01T18:13:53"
+    },
+    {
+      "index": 318,
+      "id": "a997fe2f-09f7-4233-8e7e-15c9576fb89b",
+      "title": "\u8303\u7574\u8bba\u89c6\u89d2\u7684\u601d\u60f3\u8bed\u8a00",
+      "is_owner": true,
+      "created_at": "2025-06-28T22:36:08"
+    },
+    {
+      "index": 319,
+      "id": "9657e0ba-54f6-4ea5-9a61-2cf470908aea",
+      "title": "\u77e5\u8bc6\u3001\u5b66\u4e60\u4e0e\u6559\u5b66\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-06-20T21:46:29"
+    },
+    {
+      "index": 320,
+      "id": "a6baf72b-b31e-4ce0-a15a-537de9e4e871",
+      "title": "AI+X\u8bfe\u7a0b\u8bd5\u70b9\u5728SIAS\u7684\u5b9e\u65bd\u65b9\u6848",
+      "is_owner": true,
+      "created_at": "2025-06-19T07:51:04"
+    },
+    {
+      "index": 321,
+      "id": "7f656d87-bab7-4800-a49d-bcc75f6271f7",
+      "title": "Richard T. Report Part 1: Health & Balance Assessment",
+      "is_owner": false,
+      "created_at": "2025-06-17T06:12:03"
+    },
+    {
+      "index": 322,
+      "id": "4d8af673-f6f8-49b8-b575-9628e08e19b4",
+      "title": "AI \u4e0e\u6559\u80b2\u7684\u672a\u6765\uff1a\u5171\u751f\u667a\u80fd\u8d4b\u80fd\u8d85\u7ea7\u4e2a\u4f53",
+      "is_owner": true,
+      "created_at": "2025-06-17T06:09:58"
+    },
+    {
+      "index": 323,
+      "id": "96f6e76e-c7f4-4588-861f-06f35fa13cbb",
+      "title": "\u4eba\u673a\u5171\u751f\uff1a\u91cd\u5851\u6559\u80b2\u672a\u6765",
+      "is_owner": true,
+      "created_at": "2025-06-16T10:41:44"
+    },
+    {
+      "index": 324,
+      "id": "0e770fdf-249c-40d1-939d-3ecd0e40f136",
+      "title": "Assessing AI and Meta-Skills in Education",
+      "is_owner": true,
+      "created_at": "2025-05-19T22:58:19"
+    },
+    {
+      "index": 325,
+      "id": "fbed4b1c-38ac-45a0-8b2c-f762e11d225d",
+      "title": "COSMOS: Mimicking Consciousness in AGI",
+      "is_owner": true,
+      "created_at": "2025-05-17T23:20:16"
+    },
+    {
+      "index": 326,
+      "id": "4158ce58-8bae-40d7-a47f-2bbf4e3cbb71",
+      "title": "Building n8n Web Apps with Lovable and Superbase",
+      "is_owner": true,
+      "created_at": "2025-05-10T21:01:51"
+    },
+    {
+      "index": 327,
+      "id": "27417d5c-0ee3-4f54-987c-4fd035690270",
+      "title": "Building No-Code Web Apps with n8n and Superbase",
+      "is_owner": true,
+      "created_at": "2025-05-10T20:55:27"
+    },
+    {
+      "index": 328,
+      "id": "24772b4a-4abc-4075-835a-0f5b1a5efc7a",
+      "title": "Reinforcement Learning Definitions and Concepts",
+      "is_owner": true,
+      "created_at": "2025-05-08T01:06:39"
+    },
+    {
+      "index": 329,
+      "id": "73395664-680e-4f57-a429-ec1ea43a3ca7",
+      "title": "Neuro-Symbolic AI Agent for Education",
+      "is_owner": true,
+      "created_at": "2025-05-06T19:38:07"
+    },
+    {
+      "index": 330,
+      "id": "64a30907-dde3-42ec-886b-c85885919ae0",
+      "title": "Educational Knowledge Graphs: Framework and AI Integration",
+      "is_owner": true,
+      "created_at": "2025-05-06T01:49:56"
+    },
+    {
+      "index": 331,
+      "id": "26e72351-bb73-405b-bb99-5d19af5d97fc",
+      "title": "AI Risk: Information, Agency, and Accountability",
+      "is_owner": true,
+      "created_at": "2025-05-06T01:39:47"
+    },
+    {
+      "index": 332,
+      "id": "b8d89ad1-4e65-4506-8332-85f6137444a9",
+      "title": "\u57fa\u4e8e\u7b2c\u4e00\u539f\u7406\u7684\u4eba\u5de5\u667a\u80fd\u98ce\u9669\u8bc4\u4f30\u6846\u67b6",
+      "is_owner": true,
+      "created_at": "2025-05-05T23:09:05"
+    },
+    {
+      "index": 333,
+      "id": "c66b045e-9c98-4cca-84bf-4d95214ac890",
+      "title": "Faculty Guide to AI+X Education",
+      "is_owner": true,
+      "created_at": "2025-05-05T22:16:08"
+    },
+    {
+      "index": 334,
+      "id": "00bdf259-60bf-4f8e-96bd-82fc7ad13468",
+      "title": "Educator's Guide to AI+X Pedagogy",
+      "is_owner": true,
+      "created_at": "2025-05-04T18:07:44"
+    },
+    {
+      "index": 335,
+      "id": "ea752ee3-ee9f-4d11-8793-33589e0618c0",
+      "title": "IEEE Agentic Systems Standards: P3394 & P3428",
+      "is_owner": true,
+      "created_at": "2025-05-04T18:03:36"
+    },
+    {
+      "index": 336,
+      "id": "e823d17f-bd60-4bc7-b163-08cd983a1881",
+      "title": "Designing Intelligent Agents: From Planning to Implementation",
+      "is_owner": true,
+      "created_at": "2025-05-01T13:54:40"
+    },
+    {
+      "index": 337,
+      "id": "281d0aa3-e6f0-45a2-b1aa-8863fa0142c3",
+      "title": "Google ADK Agent Deployment on Vertex AI",
+      "is_owner": true,
+      "created_at": "2025-05-01T10:36:20"
+    },
+    {
+      "index": 338,
+      "id": "5170cfda-ab99-4f37-afd3-b6b77388be43",
+      "title": "Agent-Based Interactive Learning Task Design",
+      "is_owner": true,
+      "created_at": "2025-04-30T06:30:53"
+    },
+    {
+      "index": 339,
+      "id": "d140f26b-21a8-4974-a851-1050258e3dc1",
+      "title": "Google ADK: Building AI Agents with Light LLM",
+      "is_owner": true,
+      "created_at": "2025-04-23T09:51:48"
+    },
+    {
+      "index": 340,
+      "id": "c4e6052a-fc8a-4c65-a4bc-ce47033f77cd",
+      "title": "AI+X: Multidisciplinary AI-Enhanced Education Pilot Program",
+      "is_owner": true,
+      "created_at": "2025-04-21T19:02:43"
+    },
+    {
+      "index": 341,
+      "id": "f4bbc1f9-adec-48b3-b9da-4b9af71a9a68",
+      "title": "NEOLAF: A Neuro-Symbolic Agent for Adaptive Education",
+      "is_owner": true,
+      "created_at": "2025-04-17T09:52:55"
+    },
+    {
+      "index": 342,
+      "id": "fe4af033-d147-4c98-95a8-d2747692621c",
+      "title": "Restructuring the Global Trading System: Tariffs and Currencies",
+      "is_owner": true,
+      "created_at": "2025-04-06T22:03:03"
+    },
+    {
+      "index": 343,
+      "id": "0ccd5b9c-cdf5-425e-bd19-273db43edfa9",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-04-05T20:41:55"
+    },
+    {
+      "index": 344,
+      "id": "55d73187-542f-4ab2-8f35-883023e2a6c9",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-04-05T20:41:05"
+    },
+    {
+      "index": 345,
+      "id": "409ed786-c1b7-492a-a876-330b52ad4a88",
+      "title": "Full Stack App Backend with AI and Firebase",
+      "is_owner": true,
+      "created_at": "2025-04-05T07:37:34"
+    },
+    {
+      "index": 346,
+      "id": "e3642689-aaea-4b1b-901c-f2401f59a687",
+      "title": "AI in Educational Assessment: A Bibliometric Review",
+      "is_owner": true,
+      "created_at": "2025-03-30T06:05:26"
+    },
+    {
+      "index": 347,
+      "id": "214b82d3-ee87-407e-b736-391a1e3f83e7",
+      "title": "Adaptive AI Agent Framework Standard",
+      "is_owner": true,
+      "created_at": "2025-03-13T08:06:49"
+    },
+    {
+      "index": 348,
+      "id": "47e88068-553f-4cde-bba7-2b20671e867b",
+      "title": "Kumon, China, and the Future of AI-Personalized Education",
+      "is_owner": true,
+      "created_at": "2025-03-05T15:51:24"
+    },
+    {
+      "index": 349,
+      "id": "f225c191-ed0a-4152-a051-56a1e94e437f",
+      "title": "AI Agent Building: 26 Key Takeaways",
+      "is_owner": true,
+      "created_at": "2025-03-04T16:16:54"
+    },
+    {
+      "index": 350,
+      "id": "8494d7fb-9d4a-4469-aa3f-78fb5d43cbca",
+      "title": "IEEE 2807.6: Educational Knowledge Graph Architectural Framework and Application",
+      "is_owner": true,
+      "created_at": "2025-03-04T10:55:35"
+    },
+    {
+      "index": 351,
+      "id": "76920db2-f462-45b7-abfb-8d35afc6758b",
+      "title": "IEEE Guide for Educational Knowledge Graph Architecture",
+      "is_owner": false,
+      "created_at": "2025-03-04T10:38:31"
+    },
+    {
+      "index": 352,
+      "id": "28929157-50a2-4ff8-8e5e-ea93173a5474",
+      "title": "Building AI Agents: A 2025 Guide",
+      "is_owner": true,
+      "created_at": "2025-03-03T19:25:54"
+    },
+    {
+      "index": 353,
+      "id": "36d7ea92-1522-437a-905d-637c1e3e1c60",
+      "title": "SWE-RL: Reinforcement Learning for LLM Reasoning in Software Engineering",
+      "is_owner": true,
+      "created_at": "2025-03-03T12:40:41"
+    },
+    {
+      "index": 354,
+      "id": "f73730b0-c0c3-4307-9d89-e652a3d0f3c3",
+      "title": "DeepSeek R1: Long Reasoning, RL\u590d\u73b0, and Scaling Insights",
+      "is_owner": true,
+      "created_at": "2025-03-03T12:38:06"
+    },
+    {
+      "index": 355,
+      "id": "194701e3-36aa-4712-82e8-3770825ad415",
+      "title": "Building AI Agents: From Theory to No-Code Implementation",
+      "is_owner": true,
+      "created_at": "2025-03-01T21:22:52"
+    },
+    {
+      "index": 356,
+      "id": "846ccdd0-e314-4546-a1b2-b558be89d919",
+      "title": "LLMs: Practical Applications, Settings, and Usage in 2025",
+      "is_owner": true,
+      "created_at": "2025-03-01T21:17:27"
+    },
+    {
+      "index": 357,
+      "id": "ceae196c-ed34-4189-9dc2-e316a7b20459",
+      "title": "Interleaved-Modal Chain-of-Thought: Reasoning with Vision-Language Models",
+      "is_owner": true,
+      "created_at": "2025-03-01T08:16:07"
+    },
+    {
+      "index": 358,
+      "id": "9967332b-fd48-44ae-a20e-1cd34b500142",
+      "title": "RedStar: Scaling Long-CoT Data for Slow-Reasoning Systems",
+      "is_owner": true,
+      "created_at": "2025-03-01T08:16:00"
+    },
+    {
+      "index": 359,
+      "id": "220ed511-2bdc-43a9-bd85-30eba536174d",
+      "title": "Chain of Draft: Minimalist Reasoning for Language Models",
+      "is_owner": true,
+      "created_at": "2025-03-01T07:08:44"
+    },
+    {
+      "index": 360,
+      "id": "f680a5a1-19c4-48c1-ab77-9e35e0997503",
+      "title": "Generative AI Tools: ChatGPT in Education and Psychological Applications",
+      "is_owner": true,
+      "created_at": "2025-02-25T16:30:06"
+    },
+    {
+      "index": 361,
+      "id": "854e2a2b-4e5b-4513-8edb-10dc1596e5a3",
+      "title": "AI in Computer Science Education: Transformation and Course Design",
+      "is_owner": true,
+      "created_at": "2025-02-25T16:30:04"
+    },
+    {
+      "index": 362,
+      "id": "47b26429-099b-4484-9f0f-0b1fbaa26e1f",
+      "title": "AI-Augmented Pedagogy: Education in the Age of Cognitive Partnership",
+      "is_owner": true,
+      "created_at": "2025-02-23T19:43:40"
+    },
+    {
+      "index": 363,
+      "id": "c2cb3f3b-75be-4500-b94a-80d608c0d889",
+      "title": "Memetic Agents and P3394 Agent Framework: A Discussion",
+      "is_owner": true,
+      "created_at": "2025-02-19T17:45:54"
+    },
+    {
+      "index": 364,
+      "id": "9c2ae7bc-a75b-47e4-8942-b9d59e98cc94",
+      "title": "Memetic Agents: Social Learning and Knowledge Evolution in AI",
+      "is_owner": true,
+      "created_at": "2025-02-19T15:28:21"
+    },
+    {
+      "index": 365,
+      "id": "46c946e4-b3ae-4989-ae63-0d9d53babeed",
+      "title": "AI-Era Exams: Revolutionizing Assessment Content, Goals, and Methods",
+      "is_owner": true,
+      "created_at": "2025-02-16T21:48:23"
+    },
+    {
+      "index": 366,
+      "id": "bc2c3e87-3e32-4a98-b883-648549d5064c",
+      "title": "AI: The Power of Thinking Time",
+      "is_owner": true,
+      "created_at": "2025-02-16T21:47:56"
+    },
+    {
+      "index": 367,
+      "id": "34fd33cb-9795-4c6a-bb60-eedffc6e1634",
+      "title": "Elon Musk on Warfare's Future at West Point",
+      "is_owner": true,
+      "created_at": "2025-02-16T14:28:01"
+    },
+    {
+      "index": 368,
+      "id": "3a5df748-0e7a-478a-b46f-de7f0b19c191",
+      "title": "Generative AI Impact on Critical Thinking in Knowledge Work",
+      "is_owner": true,
+      "created_at": "2025-02-16T14:27:52"
+    },
+    {
+      "index": 369,
+      "id": "5e6a18fa-74f7-4c47-af0f-654bb6901e98",
+      "title": "AI, Geopolitics, and the Cold War 2.0",
+      "is_owner": true,
+      "created_at": "2025-02-15T09:36:05"
+    },
+    {
+      "index": 370,
+      "id": "78af2810-563c-4922-9cfe-63bf2891cba8",
+      "title": "Pydantic AI and LangGraph: Building AI Agents and Workflows",
+      "is_owner": true,
+      "created_at": "2025-02-14T21:59:53"
+    },
+    {
+      "index": 371,
+      "id": "43e46965-aef3-4be7-9f57-d0ce00777cb5",
+      "title": "Adapting the US Economy to the AI Boom",
+      "is_owner": true,
+      "created_at": "2025-02-14T21:48:42"
+    },
+    {
+      "index": 372,
+      "id": "19f9e9de-f69a-48dd-b7f7-fbafe3983cb8",
+      "title": "American Power, Trump, and the Age of Empire Strikes Back",
+      "is_owner": true,
+      "created_at": "2025-02-14T21:04:17"
+    },
+    {
+      "index": 373,
+      "id": "098c1301-87dd-4e48-8801-1db55dcde7c9",
+      "title": "German Response to US Vice President's Remarks on European Democracy",
+      "is_owner": true,
+      "created_at": "2025-02-14T20:25:58"
+    },
+    {
+      "index": 374,
+      "id": "e0277193-be5b-40a6-a676-35bf70951b23",
+      "title": "Vance's Munich Security Conference Speech",
+      "is_owner": true,
+      "created_at": "2025-02-14T20:04:24"
+    },
+    {
+      "index": 375,
+      "id": "49a60f3c-d1a7-40ab-ad6e-f20eb7927e6e",
+      "title": "Anthropic's MCP with Amazon Bedrock LLMs",
+      "is_owner": true,
+      "created_at": "2025-02-14T19:59:17"
+    },
+    {
+      "index": 376,
+      "id": "7f868f67-8ce8-4c29-9a17-677cef36d891",
+      "title": "Vance on AI: Opportunity, Not Risk",
+      "is_owner": true,
+      "created_at": "2025-02-14T19:58:02"
+    },
+    {
+      "index": 377,
+      "id": "d6396914-e3c1-4fd8-8103-5240dee3ee8a",
+      "title": "Dual-Perspective World Modeling with Transformers and Multimodal Fusion",
+      "is_owner": true,
+      "created_at": "2025-02-13T13:12:09"
+    },
+    {
+      "index": 378,
+      "id": "97b4ad3c-fa90-47ac-bc95-cae671b75300",
+      "title": "O3 Mini vs. DeepSeek R1: A Coding Showdown",
+      "is_owner": true,
+      "created_at": "2025-02-13T13:08:18"
+    },
+    {
+      "index": 379,
+      "id": "06a1bc49-8fd0-4ce2-b944-60df590c4af0",
+      "title": "Productivity, Innovation, and the American Future",
+      "is_owner": true,
+      "created_at": "2025-02-12T23:34:22"
+    },
+    {
+      "index": 380,
+      "id": "e5357c92-c4db-4f0d-bf2d-873326ab6c7a",
+      "title": "Deep Reasoning Translation for Literature",
+      "is_owner": true,
+      "created_at": "2025-02-12T23:34:14"
+    },
+    {
+      "index": 381,
+      "id": "35c54e7c-8dfe-4117-b4cb-07b36a35c576",
+      "title": "What We Know About Our Schools and Achievement",
+      "is_owner": true,
+      "created_at": "2025-02-07T09:05:51"
+    },
+    {
+      "index": 382,
+      "id": "2d405ecf-b773-4965-86be-16382fd75a43",
+      "title": "A Deep Dive into Large Language Models",
+      "is_owner": false,
+      "created_at": "2025-02-07T07:29:35"
+    },
+    {
+      "index": 383,
+      "id": "5f4dee05-d705-47ac-b05c-6aa11c8478a3",
+      "title": "NEOLAF Agent: A Neuro-Symbolic Approach to Knowledge Acquisition",
+      "is_owner": false,
+      "created_at": "2025-02-07T07:29:10"
+    },
+    {
+      "index": 384,
+      "id": "c8d91dca-5158-4707-9dbd-cfb0ca557693",
+      "title": "Neuro-Symbolic Agents for Adaptive Education",
+      "is_owner": true,
+      "created_at": "2025-02-06T15:48:33"
+    },
+    {
+      "index": 385,
+      "id": "0122e555-43cd-4426-9b64-5c9ff6375d28",
+      "title": "17 Essential Python Libraries for AI Engineers",
+      "is_owner": true,
+      "created_at": "2025-02-06T15:48:31"
+    },
+    {
+      "index": 386,
+      "id": "67f2dabb-1546-4bfa-a544-65fc41873e92",
+      "title": "Building Effective AI Agents: Practical Tips and Techniques",
+      "is_owner": true,
+      "created_at": "2025-01-31T23:21:46"
+    },
+    {
+      "index": 387,
+      "id": "9b2c1376-5c8d-4203-b95e-2987e9ebde31",
+      "title": "IEEE AI Standards Committee Roadmap",
+      "is_owner": true,
+      "created_at": "2025-01-29T14:31:19"
+    },
+    {
+      "index": 388,
+      "id": "27c5a851-c054-4464-b691-33d332c043ad",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2025-01-26T10:00:25"
+    },
+    {
+      "index": 389,
+      "id": "ca61608c-19e3-4df3-9eed-4e7be06194c7",
+      "title": "Automating Artificial Life Discovery with Foundation Models",
+      "is_owner": true,
+      "created_at": "2025-01-26T08:35:49"
+    },
+    {
+      "index": 390,
+      "id": "4190b333-85e4-4233-bcfa-20f02403bcd9",
+      "title": "Adaptive Learning Solution for Open University of China",
+      "is_owner": true,
+      "created_at": "2025-01-26T01:18:54"
+    },
+    {
+      "index": 391,
+      "id": "5c78b0c6-1d3e-46ba-8cae-0da2329e81e5",
+      "title": "Mastering WebRTC and LiveKit for Multimodal AI Agents",
+      "is_owner": true,
+      "created_at": "2025-01-26T01:14:47"
+    },
+    {
+      "index": 392,
+      "id": "19ae1675-cee5-4e10-8414-de20158592c0",
+      "title": "Artificial Intelligence and the Future of Work",
+      "is_owner": true,
+      "created_at": "2025-01-02T13:31:13"
+    },
+    {
+      "index": 393,
+      "id": "e6278426-3dbf-4cf4-91fe-649feb7138ee",
+      "title": "Building AI Agents with CrewAI, Zapier, and Cursor AI",
+      "is_owner": true,
+      "created_at": "2024-12-29T20:04:01"
+    },
+    {
+      "index": 394,
+      "id": "f6623d23-6258-4ab0-a5e0-e9636854a11f",
+      "title": "Building AI Agents: A Comprehensive Guide",
+      "is_owner": true,
+      "created_at": "2024-12-24T16:55:21"
+    },
+    {
+      "index": 395,
+      "id": "b25e2c11-48ef-4815-9bfa-f4ca4c13db04",
+      "title": "LLM Function Calling: A Deep Dive into AI Tools",
+      "is_owner": true,
+      "created_at": "2024-12-24T10:11:42"
+    },
+    {
+      "index": 396,
+      "id": "752f1b65-a76d-4334-b9e8-2bfc1102e88d",
+      "title": "OpenAI Dev Day Holiday Edition: Day 9",
+      "is_owner": true,
+      "created_at": "2024-12-18T14:24:33"
+    },
+    {
+      "index": 397,
+      "id": "3b412642-029c-4ad2-aab2-32a714ab26f0",
+      "title": "A Decade of Sequence-to-Sequence Learning",
+      "is_owner": true,
+      "created_at": "2024-12-14T20:16:54"
+    },
+    {
+      "index": 398,
+      "id": "3d259f67-b26f-43f1-8460-a5d90ee84c81",
+      "title": "Building Google's Gemini: From AlphaGo to AGI",
+      "is_owner": true,
+      "created_at": "2024-12-14T20:10:24"
+    },
+    {
+      "index": 399,
+      "id": "fba30c30-4e13-4233-a76c-127859fc63f0",
+      "title": "P3394 LLM Agent Interface Framework Architecture",
+      "is_owner": true,
+      "created_at": "2024-12-12T08:14:27"
+    },
+    {
+      "index": 400,
+      "id": "4a56fa12-e6d8-40a2-b5b9-ba73b0800849",
+      "title": "HTN-Based Intelligent Tutoring Systems",
+      "is_owner": true,
+      "created_at": "2024-12-11T20:51:09"
+    },
+    {
+      "index": 401,
+      "id": "56754ae9-3847-4782-b030-14741c7225de",
+      "title": "The Power of Heart Vision",
+      "is_owner": true,
+      "created_at": "2024-12-07T09:24:26"
+    },
+    {
+      "index": 402,
+      "id": "a5f600d7-3212-43ae-8924-0825c030a854",
+      "title": "LLM 2.0: From Inference to Self-Reference",
+      "is_owner": true,
+      "created_at": "2024-12-07T09:24:20"
+    },
+    {
+      "index": 403,
+      "id": "7bc49d53-c64e-48ef-8e0b-6775843f700e",
+      "title": "AI's Steady March: A Conversation with Mustafa Suleyman",
+      "is_owner": true,
+      "created_at": "2024-12-07T01:27:25"
+    },
+    {
+      "index": 404,
+      "id": "a7a26d48-c851-4876-bf98-0035bc04afcc",
+      "title": "The Future of Education with AI",
+      "is_owner": true,
+      "created_at": "2024-12-07T00:44:52"
+    },
+    {
+      "index": 405,
+      "id": "3045eef5-2d37-4ead-85b1-c940f554bb83",
+      "title": "Scaling Laws and the Future of AI",
+      "is_owner": false,
+      "created_at": "2024-12-07T00:33:58"
+    },
+    {
+      "index": 406,
+      "id": "9365c43f-f955-4fa6-8290-d8a7ca9cd6db",
+      "title": "A Conversation with Grady Booch on Software Architecture",
+      "is_owner": true,
+      "created_at": "2024-12-07T00:22:50"
+    },
+    {
+      "index": 407,
+      "id": "21677b02-65ba-4ae4-9dfa-51dc71759b06",
+      "title": "P3394 LLM Agent Interface Framework Architecture - V1",
+      "is_owner": true,
+      "created_at": "2024-11-28T20:55:54"
+    },
+    {
+      "index": 408,
+      "id": "2cc09d6c-26c4-4d27-aa14-faea443a0dac",
+      "title": "AI and the Limits of Science",
+      "is_owner": true,
+      "created_at": "2024-11-27T19:24:07"
+    },
+    {
+      "index": 409,
+      "id": "1bf70f23-77dd-47b0-bd29-28e2bdce69b6",
+      "title": "Anthropic's Model Context Protocol: A Game Changer for AI",
+      "is_owner": true,
+      "created_at": "2024-11-26T21:21:14"
+    },
+    {
+      "index": 410,
+      "id": "48356e1b-f9d8-402a-8b12-e2edacce9d61",
+      "title": "Neuro-Symbolic Intelligence: A Hypothesis and Architecture",
+      "is_owner": false,
+      "created_at": "2024-11-26T21:04:58"
+    },
+    {
+      "index": 411,
+      "id": "5de9d0cc-1587-47ed-a179-28ce3e364a9b",
+      "title": "Machine Learning",
+      "is_owner": true,
+      "created_at": "2024-11-26T21:01:16"
+    },
+    {
+      "index": 412,
+      "id": "740ae8cb-b021-4cdf-88ff-5af67eed2bad",
+      "title": "AI-Powered User Adaptability System",
+      "is_owner": true,
+      "created_at": "2024-11-25T13:24:04"
+    },
+    {
+      "index": 413,
+      "id": "5a8173d2-0fb9-4185-be88-5246a48de3d2",
+      "title": "Software Engineering Body of Knowledge (SWEBOK Guide V4.0)",
+      "is_owner": true,
+      "created_at": "2024-11-25T08:20:09"
+    },
+    {
+      "index": 414,
+      "id": "9dd65d7c-8a2d-4c6f-bdfe-7b18bbe068ba",
+      "title": "Graphy V1: A Realtime Graph RAG App",
+      "is_owner": true,
+      "created_at": "2024-11-24T17:26:36"
+    },
+    {
+      "index": 415,
+      "id": "e64d6b41-98e1-4d48-9619-e9406f45a2aa",
+      "title": "Local Graph RAG with LLAMA 3.1",
+      "is_owner": true,
+      "created_at": "2024-11-24T17:07:38"
+    },
+    {
+      "index": 416,
+      "id": "50757a42-e09d-4f2f-911e-5f29986f959e",
+      "title": "",
+      "is_owner": true,
+      "created_at": "2024-11-24T02:12:26"
+    },
+    {
+      "index": 417,
+      "id": "248273b0-9de4-4fbb-a22d-4e64b76a5af0",
+      "title": "Hu-Tong-Paper",
+      "is_owner": true,
+      "created_at": "2024-11-24T00:50:15"
+    },
+    {
+      "index": 418,
+      "id": "9765d09e-b3a9-4885-b758-a6645b40772c",
+      "title": "Vertical agent notebook",
+      "is_owner": true,
+      "created_at": "2024-11-22T17:38:30"
+    },
+    {
+      "index": 419,
+      "id": "b3b3a886-267f-4cac-89fe-b8ee173e209e",
+      "title": "Untitled notebook",
+      "is_owner": true,
+      "created_at": "2024-11-09T08:23:14"
+    },
+    {
+      "index": 420,
+      "id": "29c38029-e6cc-4d3e-8618-2f69b4302254",
+      "title": "P3394",
+      "is_owner": true,
+      "created_at": "2024-11-09T08:22:55"
+    },
+    {
+      "index": 421,
+      "id": "15008f31-f377-4e6b-a9e1-02b25b9288a5",
+      "title": "UPenn AMA Lecture",
+      "is_owner": true,
+      "created_at": "2024-11-08T04:18:33"
+    },
+    {
+      "index": 422,
+      "id": "f7be32f2-e238-4a78-b47e-cac226c0b017",
+      "title": "Review paper - IEEE Computer",
+      "is_owner": true,
+      "created_at": "2024-03-08T13:51:25"
+    },
+    {
+      "index": 423,
+      "id": "865f3856-27fc-4382-8e16-0834b13cc3cf",
+      "title": "Meeting with Tom on Category Theory and Demo",
+      "is_owner": true,
+      "created_at": "2024-03-08T13:27:17"
+    },
+    {
+      "index": 424,
+      "id": "f7607d7a-584c-4f35-96fc-f6815c573a6c",
+      "title": "Introduction to NotebookLM",
+      "is_owner": false,
+      "created_at": "2024-03-08T13:23:52"
+    }
+  ],
+  "count": 424
+}
