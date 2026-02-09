@@ -1,14 +1,11 @@
 ---
+name: paper-draft-stitcher
+description: "Draft synthesis & cohesive paper builder. Combine multiple existing draft segments, annotations, comments, suggested edits, and newly added passages into a single cohesive academic paper while preserving all substantive content (arguments, evidence, nuance) and improving narrative flow and structure. Use when you have fragmented sections or multiple draft iterations and need preserve-first integration (not writing from scratch, not aggressive summarization) with consistent terminology/voice and traceability. Default final output: LaTeX."
 version: 0.1.0
 author: ''
 tags:
 - myskills:custom
 source: git
----
-
----
-name: paper-draft-stitcher
-description: Draft synthesis & cohesive paper builder. Combine multiple existing draft segments, annotations, comments, suggested edits, and newly added passages into a single cohesive academic paper while preserving all substantive content (arguments, evidence, nuance) and improving narrative flow and structure. Use when you have fragmented sections or multiple draft iterations and need preserve-first integration (not writing from scratch, not aggressive summarization) with consistent terminology/voice and traceability. Default final output: LaTeX.
 ---
 
 # paper-draft-stitcher

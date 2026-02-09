@@ -1,4 +1,6 @@
 ---
+name: canvas
+description: Display HTML content on connected Clawdbot nodes (Mac, iOS, Android) via the canvas tool. Present games, visualizations, dashboards, and interactive demos.
 version: 0.1.0
 author: ''
 tags:
